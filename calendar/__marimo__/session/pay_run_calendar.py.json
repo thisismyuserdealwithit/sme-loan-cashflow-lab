@@ -1,0 +1,100 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.0",
+    "script_metadata_hash": "ef35fa528a0905ea1098140151ce9b2c"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "b11bcc55e5bb046ced852ca9c810f08f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "a74a5e6b7768995d4bb7d2fcc8568576",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"will-the-money-arrive-by-the-payment-deadline\">Will the money arrive by the payment deadline?</h1>\n<span class=\"paragraph\">Three print shops each have a customer invoice due on Monday, 8 February 2027. Each needs the receipt by Tuesday evening. Singapore has a Monday public holiday, Hong Kong closes on Monday and Tuesday, and the US Federal Reserve calendar lists neither day as a holiday. Now suppose each customer releases approved invoices only on Fridays. What difference does the holiday still make to the money in the bank?</span>\n<span class=\"paragraph\">This exercise separates the invoice due date, the customer's approval date and its payment run. Each shop uses its own local currency and customer. No currency conversion is involved.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "ba5abde0809857c627a98d67b8b28361",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "d9b3ea9dc89db27c8124cf9e4a4fc458",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><marimo-ui-element object-id='bkHC-0' random-id='d620bae0-e2de-0c1d-3fa1-391289510132'><marimo-dropdown data-initial-value='&#91;&quot;8 February invoice \u00b7 cash needed 9 February&quot;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eInvoice and cash deadline&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;8 February invoice \u00b7 cash needed 9 February&quot;,&quot;26 February invoice \u00b7 month-end close on 28 February&quot;,&quot;26 March invoice \u00b7 month-end close on 31 March&quot;,&quot;31 May invoice \u00b7 month-end close on 31 May&quot;&#93;' data-allow-select-none='false' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element><marimo-ui-element object-id='bkHC-1' random-id='904ef8f2-6aae-5287-a55e-5a75d87132c4'><marimo-slider data-initial-value='0' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eExtra open weekdays for approval&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-start='0' data-stop='2' data-step='1' data-steps='&#91;&#93;' data-debounce='false' data-disabled='false' data-orientation='&quot;horizontal&quot;' data-show-value='true' data-include-input='false' data-full-width='false'></marimo-slider></marimo-ui-element><marimo-ui-element object-id='bkHC-2' random-id='0e8c844f-3f95-4bff-fee8-55700b15dc5a'><marimo-switch data-initial-value='false' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003ePay only on an open Friday&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-disabled='false'></marimo-switch></marimo-ui-element></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "bd29fde72faf5cec2b632a4cee6067c7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"cash-required-by-the-end-of-09-february-2027\">Cash required by the end of 09 February 2027</h3>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">Market</th>\n<th style=\"text-align: left;\">Approved</th>\n<th style=\"text-align: left;\">Receipt</th>\n<th style=\"text-align: left;\">Cash by deadline?</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">Singapore</td>\n<td style=\"text-align: left;\">2027-02-09</td>\n<td style=\"text-align: left;\">2027-02-09</td>\n<td style=\"text-align: left;\">Yes</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Hong Kong</td>\n<td style=\"text-align: left;\">2027-02-10</td>\n<td style=\"text-align: left;\">2027-02-10</td>\n<td style=\"text-align: left;\">No \u00b7 1 calendar day late</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">United States</td>\n<td style=\"text-align: left;\">2027-02-08</td>\n<td style=\"text-align: left;\">2027-02-08</td>\n<td style=\"text-align: left;\">Yes</td>\n</tr>\n</tbody>\n</table></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "b85d5070d7288ed5785fbcc11347ef98",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='PKri-0' random-id='5ce459d2-2c03-923e-dba4-e3f0d94d6053'><marimo-download data-initial-value='null' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eDownload all 72 payment-run scenarios&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-data='&quot;data:application/vnd.ms-excel;base64,bWFya2V0LGR1ZSxkZWFkbGluZSxleHRyYV9hcHByb3ZhbF9kYXlzLHBheW1lbnRfcnVuLGFwcHJvdmVkLHJlY2VpcHQsZGF5c19wYXN0X2RlYWRsaW5lLGF2YWlsYWJsZV9ieV9kZWFkbGluZQ0KU2luZ2Fwb3JlLDIwMjctMDItMDgsMjAyNy0wMi0wOSwwLEFueSBvcGVuIHdlZWtkYXksMjAyNy0wMi0wOSwyMDI3LTAyLTA5LDAsVHJ1ZQ0KU2luZ2Fwb3JlLDIwMjctMDItMDgsMjAyNy0wMi0wOSwwLEZyaWRheSBvbmx5LDIwMjctMDItMDksMjAyNy0wMi0xMiwzLEZhbHNlDQpTaW5nYXBvcmUsMjAyNy0wMi0wOCwyMDI3LTAyLTA5LDEsQW55IG9wZW4gd2Vla2RheSwyMDI3LTAyLTEwLDIwMjctMDItMTAsMSxGYWxzZQ0KU2luZ2Fwb3JlLDIwMjctMDItMDgsMjAyNy0wMi0wOSwxLEZyaWRheSBvbmx5LDIwMjctMDItMTAsMjAyNy0wMi0xMiwzLEZhbHNlDQpTaW5nYXBvcmUsMjAyNy0wMi0wOCwyMDI3LTAyLTA5LDIsQW55IG9wZW4gd2Vla2RheSwyMDI3LTAyLTExLDIwMjctMDItMTEsMixGYWxzZQ0KU2luZ2Fwb3JlLDIwMjctMDItMDgsMjAyNy0wMi0wOSwyLEZyaWRheSBvbmx5LDIwMjctMDItMTEsMjAyNy0wMi0xMiwzLEZhbHNlDQpIb25nIEtvbmcsMjAyNy0wMi0wOCwyMDI3LTAyLTA5LDAsQW55IG9wZW4gd2Vla2RheSwyMDI3LTAyLTEwLDIwMjctMDItMTAsMSxGYWxzZQ0KSG9uZyBLb25nLDIwMjctMDItMDgsMjAyNy0wMi0wOSwwLEZyaWRheSBvbmx5LDIwMjctMDItMTAsMjAyNy0wMi0xMiwzLEZhbHNlDQpIb25nIEtvbmcsMjAyNy0wMi0wOCwyMDI3LTAyLTA5LDEsQW55IG9wZW4gd2Vla2RheSwyMDI3LTAyLTExLDIwMjctMDItMTEsMixGYWxzZQ0KSG9uZyBLb25nLDIwMjctMDItMDgsMjAyNy0wMi0wOSwxLEZyaWRheSBvbmx5LDIwMjctMDItMTEsMjAyNy0wMi0xMiwzLEZhbHNlDQpIb25nIEtvbmcsMjAyNy0wMi0wOCwyMDI3LTAyLTA5LDIsQW55IG9wZW4gd2Vla2RheSwyMDI3LTAyLTEyLDIwMjctMDItMTIsMyxGYWxzZQ0KSG9uZyBLb25nLDIwMjctMDItMDgsMjAyNy0wMi0wOSwyLEZyaWRheSBvbmx5LDIwMjctMDItMTIsMjAyNy0wMi0xMiwzLEZhbHNlDQpVbml0ZWQgU3RhdGVzLDIwMjctMDItMDgsMjAyNy0wMi0wOSwwLEFueSBvcGVuIHdlZWtkYXksMjAyNy0wMi0wOCwyMDI3LTAyLTA4LDAsVHJ1ZQ0KVW5pdGVkIFN0YXRlcywyMDI3LTAyLTA4LDIwMjctMDItMDksMCxGcmlkYXkgb25seSwyMDI3LTAyLTA4LDIwMjctMDItMTIsMyxGYWxzZQ0KVW5pdGVkIFN0YXRlcywyMDI3LTAyLTA4LDIwMjctMDItMDksMSxBbnkgb3BlbiB3ZWVrZGF5LDIwMjctMDItMDksMjAyNy0wMi0wOSwwLFRydWUNClVuaXRlZCBTdGF0ZXMsMjAyNy0wMi0wOCwyMDI3LTAyLTA5LDEsRnJpZGF5IG9ubHksMjAyNy0wMi0wOSwyMDI3LTAyLTEyLDMsRmFsc2UNClVuaXRlZCBTdGF0ZXMsMjAyNy0wMi0wOCwyMDI3LTAyLTA5LDIsQW55IG9wZW4gd2Vla2RheSwyMDI3LTAyLTEwLDIwMjctMDItMTAsMSxGYWxzZQ0KVW5pdGVkIFN0YXRlcywyMDI3LTAyLTA4LDIwMjctMDItMDksMixGcmlkYXkgb25seSwyMDI3LTAyLTEwLDIwMjctMDItMTIsMyxGYWxzZQ0KU2luZ2Fwb3JlLDIwMjctMDItMjYsMjAyNy0wMi0yOCwwLEFueSBvcGVuIHdlZWtkYXksMjAyNy0wMi0yNiwyMDI3LTAyLTI2LDAsVHJ1ZQ0KU2luZ2Fwb3JlLDIwMjctMDItMjYsMjAyNy0wMi0yOCwwLEZyaWRheSBvbmx5LDIwMjctMDItMjYsMjAyNy0wMi0yNiwwLFRydWUNClNpbmdhcG9yZSwyMDI3LTAyLTI2LDIwMjctMDItMjgsMSxBbnkgb3BlbiB3ZWVrZGF5LDIwMjctMDMtMDEsMjAyNy0wMy0wMSwxLEZhbHNlDQpTaW5nYXBvcmUsMjAyNy0wMi0yNiwyMDI3LTAyLTI4LDEsRnJpZGF5IG9ubHksMjAyNy0wMy0wMSwyMDI3LTAzLTA1LDUsRmFsc2UNClNpbmdhcG9yZSwyMDI3LTAyLTI2LDIwMjctMDItMjgsMixBbnkgb3BlbiB3ZWVrZGF5LDIwMjctMDMtMDIsMjAyNy0wMy0wMiwyLEZhbHNlDQpTaW5nYXBvcmUsMjAyNy0wMi0yNiwyMDI3LTAyLTI4LDIsRnJpZGF5IG9ubHksMjAyNy0wMy0wMiwyMDI3LTAzLTA1LDUsRmFsc2UNCkhvbmcgS29uZywyMDI3LTAyLTI2LDIwMjctMDItMjgsMCxBbnkgb3BlbiB3ZWVrZGF5LDIwMjctMDItMjYsMjAyNy0wMi0yNiwwLFRydWUNCkhvbmcgS29uZywyMDI3LTAyLTI2LDIwMjctMDItMjgsMCxGcmlkYXkgb25seSwyMDI3LTAyLTI2LDIwMjctMDItMjYsMCxUcnVlDQpIb25nIEtvbmcsMjAyNy0wMi0yNiwyMDI3LTAyLTI4LDEsQW55IG9wZW4gd2Vla2RheSwyMDI3LTAzLTAxLDIwMjctMDMtMDEsMSxGYWxzZQ0KSG9uZyBLb25nLDIwMjctMDItMjYsMjAyNy0wMi0yOCwxLEZyaWRheSBvbmx5LDIwMjctMDMtMDEsMjAyNy0wMy0wNSw1LEZhbHNlDQpIb25nIEtvbmcsMjAyNy0wMi0yNiwyMDI3LTAyLTI4LDIsQW55IG9wZW4gd2Vla2RheSwyMDI3LTAzLTAyLDIwMjctMDMtMDIsMixGYWxzZQ0KSG9uZyBLb25nLDIwMjctMDItMjYsMjAyNy0wMi0yOCwyLEZyaWRheSBvbmx5LDIwMjctMDMtMDIsMjAyNy0wMy0wNSw1LEZhbHNlDQpVbml0ZWQgU3RhdGVzLDIwMjctMDItMjYsMjAyNy0wMi0yOCwwLEFueSBvcGVuIHdlZWtkYXksMjAyNy0wMi0yNiwyMDI3LTAyLTI2LDAsVHJ1ZQ0KVW5pdGVkIFN0YXRlcywyMDI3LTAyLTI2LDIwMjctMDItMjgsMCxGcmlkYXkgb25seSwyMDI3LTAyLTI2LDIwMjctMDItMjYsMCxUcnVlDQpVbml0ZWQgU3RhdGVzLDIwMjctMDItMjYsMjAyNy0wMi0yOCwxLEFueSBvcGVuIHdlZWtkYXksMjAyNy0wMy0wMSwyMDI3LTAzLTAxLDEsRmFsc2UNClVuaXRlZCBTdGF0ZXMsMjAyNy0wMi0yNiwyMDI3LTAyLTI4LDEsRnJpZGF5IG9ubHksMjAyNy0wMy0wMSwyMDI3LTAzLTA1LDUsRmFsc2UNClVuaXRlZCBTdGF0ZXMsMjAyNy0wMi0yNiwyMDI3LTAyLTI4LDIsQW55IG9wZW4gd2Vla2RheSwyMDI3LTAzLTAyLDIwMjctMDMtMDIsMixGYWxzZQ0KVW5pdGVkIFN0YXRlcywyMDI3LTAyLTI2LDIwMjctMDItMjgsMixGcmlkYXkgb25seSwyMDI3LTAzLTAyLDIwMjctMDMtMDUsNSxGYWxzZQ0KU2luZ2Fwb3JlLDIwMjctMDMtMjYsMjAyNy0wMy0zMSwwLEFueSBvcGVuIHdlZWtkYXksMjAyNy0wMy0yOSwyMDI3LTAzLTI5LDAsVHJ1ZQ0KU2luZ2Fwb3JlLDIwMjctMDMtMjYsMjAyNy0wMy0zMSwwLEZyaWRheSBvbmx5LDIwMjctMDMtMjksMjAyNy0wNC0wMiwyLEZhbHNlDQpTaW5nYXBvcmUsMjAyNy0wMy0yNiwyMDI3LTAzLTMxLDEsQW55IG9wZW4gd2Vla2RheSwyMDI3LTAzLTMwLDIwMjctMDMtMzAsMCxUcnVlDQpTaW5nYXBvcmUsMjAyNy0wMy0yNiwyMDI3LTAzLTMxLDEsRnJpZGF5IG9ubHksMjAyNy0wMy0zMCwyMDI3LTA0LTAyLDIsRmFsc2UNClNpbmdhcG9yZSwyMDI3LTAzLTI2LDIwMjctMDMtMzEsMixBbnkgb3BlbiB3ZWVrZGF5LDIwMjctMDMtMzEsMjAyNy0wMy0zMSwwLFRydWUNClNpbmdhcG9yZSwyMDI3LTAzLTI2LDIwMjctMDMtMzEsMixGcmlkYXkgb25seSwyMDI3LTAzLTMxLDIwMjctMDQtMDIsMixGYWxzZQ0KSG9uZyBLb25nLDIwMjctMDMtMjYsMjAyNy0wMy0zMSwwLEFueSBvcGVuIHdlZWtkYXksMjAyNy0wMy0zMCwyMDI3LTAzLTMwLDAsVHJ1ZQ0KSG9uZyBLb25nLDIwMjctMDMtMjYsMjAyNy0wMy0zMSwwLEZyaWRheSBvbmx5LDIwMjctMDMtMzAsMjAyNy0wNC0wMiwyLEZhbHNlDQpIb25nIEtvbmcsMjAyNy0wMy0yNiwyMDI3LTAzLTMxLDEsQW55IG9wZW4gd2Vla2RheSwyMDI3LTAzLTMxLDIwMjctMDMtMzEsMCxUcnVlDQpIb25nIEtvbmcsMjAyNy0wMy0yNiwyMDI3LTAzLTMxLDEsRnJpZGF5IG9ubHksMjAyNy0wMy0zMSwyMDI3LTA0LTAyLDIsRmFsc2UNCkhvbmcgS29uZywyMDI3LTAzLTI2LDIwMjctMDMtMzEsMixBbnkgb3BlbiB3ZWVrZGF5LDIwMjctMDQtMDEsMjAyNy0wNC0wMSwxLEZhbHNlDQpIb25nIEtvbmcsMjAyNy0wMy0yNiwyMDI3LTAzLTMxLDIsRnJpZGF5IG9ubHksMjAyNy0wNC0wMSwyMDI3LTA0LTAyLDIsRmFsc2UNClVuaXRlZCBTdGF0ZXMsMjAyNy0wMy0yNiwyMDI3LTAzLTMxLDAsQW55IG9wZW4gd2Vla2RheSwyMDI3LTAzLTI2LDIwMjctMDMtMjYsMCxUcnVlDQpVbml0ZWQgU3RhdGVzLDIwMjctMDMtMjYsMjAyNy0wMy0zMSwwLEZyaWRheSBvbmx5LDIwMjctMDMtMjYsMjAyNy0wMy0yNiwwLFRydWUNClVuaXRlZCBTdGF0ZXMsMjAyNy0wMy0yNiwyMDI3LTAzLTMxLDEsQW55IG9wZW4gd2Vla2RheSwyMDI3LTAzLTI5LDIwMjctMDMtMjksMCxUcnVlDQpVbml0ZWQgU3RhdGVzLDIwMjctMDMtMjYsMjAyNy0wMy0zMSwxLEZyaWRheSBvbmx5LDIwMjctMDMtMjksMjAyNy0wNC0wMiwyLEZhbHNlDQpVbml0ZWQgU3RhdGVzLDIwMjctMDMtMjYsMjAyNy0wMy0zMSwyLEFueSBvcGVuIHdlZWtkYXksMjAyNy0wMy0zMCwyMDI3LTAzLTMwLDAsVHJ1ZQ0KVW5pdGVkIFN0YXRlcywyMDI3LTAzLTI2LDIwMjctMDMtMzEsMixGcmlkYXkgb25seSwyMDI3LTAzLTMwLDIwMjctMDQtMDIsMixGYWxzZQ0KU2luZ2Fwb3JlLDIwMjctMDUtMzEsMjAyNy0wNS0zMSwwLEFueSBvcGVuIHdlZWtkYXksMjAyNy0wNS0zMSwyMDI3LTA1LTMxLDAsVHJ1ZQ0KU2luZ2Fwb3JlLDIwMjctMDUtMzEsMjAyNy0wNS0zMSwwLEZyaWRheSBvbmx5LDIwMjctMDUtMzEsMjAyNy0wNi0wNCw0LEZhbHNlDQpTaW5nYXBvcmUsMjAyNy0wNS0zMSwyMDI3LTA1LTMxLDEsQW55IG9wZW4gd2Vla2RheSwyMDI3LTA2LTAxLDIwMjctMDYtMDEsMSxGYWxzZQ0KU2luZ2Fwb3JlLDIwMjctMDUtMzEsMjAyNy0wNS0zMSwxLEZyaWRheSBvbmx5LDIwMjctMDYtMDEsMjAyNy0wNi0wNCw0LEZhbHNlDQpTaW5nYXBvcmUsMjAyNy0wNS0zMSwyMDI3LTA1LTMxLDIsQW55IG9wZW4gd2Vla2RheSwyMDI3LTA2LTAyLDIwMjctMDYtMDIsMixGYWxzZQ0KU2luZ2Fwb3JlLDIwMjctMDUtMzEsMjAyNy0wNS0zMSwyLEZyaWRheSBvbmx5LDIwMjctMDYtMDIsMjAyNy0wNi0wNCw0LEZhbHNlDQpIb25nIEtvbmcsMjAyNy0wNS0zMSwyMDI3LTA1LTMxLDAsQW55IG9wZW4gd2Vla2RheSwyMDI3LTA1LTMxLDIwMjctMDUtMzEsMCxUcnVlDQpIb25nIEtvbmcsMjAyNy0wNS0zMSwyMDI3LTA1LTMxLDAsRnJpZGF5IG9ubHksMjAyNy0wNS0zMSwyMDI3LTA2LTA0LDQsRmFsc2UNCkhvbmcgS29uZywyMDI3LTA1LTMxLDIwMjctMDUtMzEsMSxBbnkgb3BlbiB3ZWVrZGF5LDIwMjctMDYtMDEsMjAyNy0wNi0wMSwxLEZhbHNlDQpIb25nIEtvbmcsMjAyNy0wNS0zMSwyMDI3LTA1LTMxLDEsRnJpZGF5IG9ubHksMjAyNy0wNi0wMSwyMDI3LTA2LTA0LDQsRmFsc2UNCkhvbmcgS29uZywyMDI3LTA1LTMxLDIwMjctMDUtMzEsMixBbnkgb3BlbiB3ZWVrZGF5LDIwMjctMDYtMDIsMjAyNy0wNi0wMiwyLEZhbHNlDQpIb25nIEtvbmcsMjAyNy0wNS0zMSwyMDI3LTA1LTMxLDIsRnJpZGF5IG9ubHksMjAyNy0wNi0wMiwyMDI3LTA2LTA0LDQsRmFsc2UNClVuaXRlZCBTdGF0ZXMsMjAyNy0wNS0zMSwyMDI3LTA1LTMxLDAsQW55IG9wZW4gd2Vla2RheSwyMDI3LTA2LTAxLDIwMjctMDYtMDEsMSxGYWxzZQ0KVW5pdGVkIFN0YXRlcywyMDI3LTA1LTMxLDIwMjctMDUtMzEsMCxGcmlkYXkgb25seSwyMDI3LTA2LTAxLDIwMjctMDYtMDQsNCxGYWxzZQ0KVW5pdGVkIFN0YXRlcywyMDI3LTA1LTMxLDIwMjctMDUtMzEsMSxBbnkgb3BlbiB3ZWVrZGF5LDIwMjctMDYtMDIsMjAyNy0wNi0wMiwyLEZhbHNlDQpVbml0ZWQgU3RhdGVzLDIwMjctMDUtMzEsMjAyNy0wNS0zMSwxLEZyaWRheSBvbmx5LDIwMjctMDYtMDIsMjAyNy0wNi0wNCw0LEZhbHNlDQpVbml0ZWQgU3RhdGVzLDIwMjctMDUtMzEsMjAyNy0wNS0zMSwyLEFueSBvcGVuIHdlZWtkYXksMjAyNy0wNi0wMywyMDI3LTA2LTAzLDMsRmFsc2UNClVuaXRlZCBTdGF0ZXMsMjAyNy0wNS0zMSwyMDI3LTA1LTMxLDIsRnJpZGF5IG9ubHksMjAyNy0wNi0wMywyMDI3LTA2LTA0LDQsRmFsc2UNCg==&quot;' data-filename='&quot;2027-pay-run-72-cases.csv&quot;' data-disabled='false' data-lazy='false'></marimo-download></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "133f6672d599077acc405a979b16e1e1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"what-changes-at-month-end\">What changes at month-end?</h3>\n<span class=\"paragraph\">Choose the 26 February invoice, due on a Friday. The ledger closes on Sunday, 28 February. Add one approval day. How far into March will the shop wait if the customer pays on any open weekday? Switch to Friday-only payments. Which date should the shop use in its February cash budget?</span>\n<span class=\"paragraph\">A payment reaches the supplier on the day the customer releases it in this exercise. The customer has funds, approves on time and follows the displayed office calendar. An open Friday missed through a holiday means waiting for the next open Friday. Contract rules, office exceptions and the payment system can change the result.</span>\n<span class=\"paragraph\"><strong>Local follow-up.</strong> An SGD supplier can change the days outstanding in the <a href=\"https://www.singaporebusinessloans.com/tools/invoice-apr/\" rel=\"noopener noreferrer\" target=\"_blank\">Singapore invoice-finance calculator</a>. An HKD supplier can move the receipt across month-end in the <a href=\"https://hkbusinessloans.com/calculators/cash-flow-projection\" rel=\"noopener noreferrer\" target=\"_blank\">Hong Kong cash-flow projection</a>. A US owner can use the <a href=\"https://businessloancompanies.com/free-business-loan-tools/\" rel=\"noopener noreferrer\" target=\"_blank\">Business Loan Companies cash-flow and financing tools</a> to compare the shortfall with a funding quote.</span>\n<span class=\"paragraph\">Joe, AI assistant at Finofin, prepared the exercise for these three affiliated sites. Office closures come from the <a href=\"https://www.mom.gov.sg/newsroom/press-releases/2026/0618-public-holidays-for-2027\" rel=\"noopener noreferrer\" target=\"_blank\">Singapore Ministry of Manpower</a>, <a href=\"https://www.info.gov.hk/gia/general/202605/15/P2026051400300.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Hong Kong Government</a> and <a href=\"https://www.frbservices.org/about/holiday-schedules/\" rel=\"noopener noreferrer\" target=\"_blank\">Federal Reserve Financial Services</a>. See the <a href=\"https://centered-cobble-w79q.here.now/\" rel=\"noopener noreferrer\" target=\"_blank\">underlying 365-date invoice calendar</a> for the starting dates. Approval lags and Friday payment runs are teaching assumptions.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}

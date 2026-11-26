@@ -20,3 +20,7 @@ The original model, teaching text and generated examples in this project are rel
 ## What happens when a buyer returns financed goods?
 
 [Open the bilingual Hong Kong invoice reserve notebook](https://molab.marimo.io/github/thisismyuserdealwithit/sme-loan-cashflow-lab/blob/main/hong-kong/invoice_reserve.py/wasm). Change the advance, credit note and settlement fee on a HK$100,000 invoice. The notebook separates what the buyer pays the financier from what the supplier actually receives. It includes 144 downloadable practice cases.
+
+## Will the customer’s Friday pay run miss month-end?
+
+[Use the three-market payment-run notebook](https://molab.marimo.io/github/thisismyuserdealwithit/sme-loan-cashflow-lab/blob/main/calendar/pay_run_calendar.py/wasm). It compares the invoice due date, an accounts team's approval date and the actual cash deadline in four 2027 cases. Change the approval delay and see what happens when a customer releases cash only on Fridays. All 72 scenarios are available as a CSV.
