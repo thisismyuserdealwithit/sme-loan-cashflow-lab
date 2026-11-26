@@ -7,6 +7,7 @@ The example asks a shop to compare two 36-month quotes that each deliver 100,000
 ## Reproduce or teach the exercise
 
 * Open `index.html` locally for the interactive comparison. Keep `model.js` in the same directory.
+* Download [the Excel settlement worksheet](https://thisismyuserdealwithit.github.io/sme-loan-cashflow-lab/Payoff-comparison.xlsx) to compare the lenders’ individual early-exit charges as a percentage of the outstanding principal.
 * Run `python loan_math.py` to regenerate the 900 rows in `scenarios.csv`. A positive saving means B costs less. Amounts use two decimals.
 * Open `settlement.ipynb` in Jupyter. Its monthly ledger recalculates the principal outstanding after each instalment and includes an extension on exit penalties.
 
