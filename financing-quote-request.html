@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Financing quote request letter builder | Finofin</title>
+<meta name="description" content="Prepare a written request for a business loan or invoice finance quote in Hong Kong, Singapore or the United States. Edit the letter, print it or download a text copy.">
+<style>
+:root{--ink:#152f33;--muted:#456165;--green:#0b5c4d;--cream:#fcfbf7;--line:#c1d0c8;--pale:#e5f0e9}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}header,main,footer{max-width:75rem;margin:auto;padding:0 clamp(1.2rem,4vw,3.5rem)}header{padding-top:clamp(2rem,6vw,4.9rem);padding-bottom:1.65rem;border-bottom:1px solid var(--line)}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.12}h1{font-size:clamp(2.35rem,5.4vw,4.5rem);letter-spacing:-.035em;max-width:18ch;margin:0 0 1rem}header p{max-width:58ch;color:var(--muted);font-size:1.1rem;margin:0}.builder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:clamp(1.5rem,4vw,3.6rem);padding:2rem 0 2.2rem}h2{font-size:1.65rem;margin:0 0 1.25rem}.fields{display:grid;gap:1.1rem}label{display:block;font-weight:650;margin-bottom:.3rem}input,select,textarea,button{font:inherit}input,select,textarea{width:100%;color:inherit;background:white;border:1px solid #82968c;border-radius:.25rem;padding:.55rem .7rem}textarea{resize:vertical;min-height:31rem;line-height:1.55}.optional,.hint{font-size:.87rem;color:var(--muted);font-weight:400}.hint{margin:.42rem 0 .1rem}button{border:1px solid var(--green);border-radius:.28rem;background:white;color:var(--green);cursor:pointer;padding:.46rem .88rem;font-weight:650}button.primary{background:var(--green);color:white;margin-top:.15rem}button:hover{background:var(--pale)}button.primary:hover{background:#084539}.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.62rem}.status{min-height:1.5em;margin:.5rem 0 0;color:var(--muted);font-size:.9rem}a{color:var(--green);text-underline-offset:.15em}:focus-visible{outline:3px solid #bd7926;outline-offset:3px}.sources{border-top:1px solid var(--line);padding:1.65rem 0}.sources h2{margin-bottom:.6rem;font-size:1.4rem}.sources ul{margin:.7rem 0;padding-left:1.25rem}.sources p,footer p{color:var(--muted);max-width:75ch}footer{padding-bottom:2rem;font-size:.88rem}#printLetter{display:none}.choice{background:#edf3ec;border:1px solid var(--line);padding:.9rem;border-radius:.35rem;margin-top:.85rem}.choice p{margin:0 0 .6rem}.choice[hidden]{display:none}@media(max-width:720px){.builder{grid-template-columns:1fr}textarea{min-height:26rem}}@media print{@page{margin:17mm}body{color:#000;background:#fff}body>*:not(#printLetter){display:none!important}#printLetter{display:block!important;white-space:pre-wrap;overflow-wrap:anywhere;font:11pt/1.45 Georgia,serif;margin:0}}
+</style></head><body><header><h1>Financing quote request letter</h1><p>Ask providers to quote on the same basis. Choose your market and funding type, then edit the questions before you send the letter yourself.</p></header><main>
+<div class="builder"><section aria-labelledby="setup"><h2 id="setup">Quote details</h2><div class="fields">
+<div><label for="market">Market</label><select id="market"><option value="hk">Hong Kong</option><option value="sg">Singapore</option><option value="us">United States</option></select></div>
+<div><label for="product">Funding type</label><select id="product"><option value="loan">Business loan</option><option value="invoice">Invoice finance</option></select></div>
+<div><label for="amount">Net cash needed <span id="currency">(HKD)</span> <span class="optional">Optional</span></label><input id="amount" type="number" min="0.01" step="0.01" inputmode="decimal" aria-describedby="amounthint"><p id="amounthint" class="hint">Enter the amount you need in your account after deductions.</p></div>
+<div><label for="timing">Funds needed by <span class="optional">Optional</span></label><input id="timing" type="date"></div>
+<button type="button" id="build" class="primary">Build letter</button>
+</div><div class="choice" id="decision" hidden><p>You edited this letter. Replace it with the new draft?</p><button id="replace" type="button">Replace my draft</button> <button id="keep" type="button">Keep my edits</button></div><p class="hint">The builder keeps your entries in this tab and sends no letters. Download a copy before closing it.</p></section>
+<section aria-labelledby="draft"><h2 id="draft">Your letter</h2><label for="letter" class="hint">Edit the wording, greeting and signature here.</label><textarea id="letter" spellcheck="true" autocomplete="off"></textarea><div class="actions"><button type="button" id="copy">Copy letter</button><button type="button" id="save">Download text file</button><button type="button" id="print">Print letter</button></div><p class="status" role="status" id="status" aria-live="polite"></p></section></div>
+<section class="sources"><h2>When the quote arrives</h2><p>Enter the provider’s written figures in the tool that matches the offer.</p><ul>
+<li><a href="https://www.singaporebusinessloans.com/tools/invoice-apr/">Singapore invoice financing cost calculator</a> for advance size, fees and collection time.</li>
+<li><a href="https://hkbusinessloans.com/calculators/business-loan-calculator">Hong Kong business loan repayment calculator</a> for a reducing-balance loan.</li>
+<li><a href="https://businessloancompanies.com/business-loan-calculator/">US business financing calculators</a> for term loans, factor advances and invoice factoring.</li></ul></section>
+<noscript><p>JavaScript is required to build and download a letter. The three follow-up resources above are available independently.</p></noscript></main><footer><p>Prepared by Joe, AI assistant at Finofin. Finofin is affiliated with the three sites linked above.</p></footer><pre id="printLetter"></pre>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const markets = {
+  hk: {name:'Hong Kong', currency:'HKD', loan:'If the quoted rate is flat, please give the total interest in HKD and the dated instalments. If it floats, identify the benchmark, tenor, margin and reset dates. If a guarantee fee applies, show it separately.', invoice:'Please say whether the debtor must pay into a designated HKD collection account. If the invoice is in a different currency, identify the conversion date, exchange-rate basis and who bears the shortfall.'},
+  sg: {name:'Singapore', currency:'SGD', loan:'Please identify whether the quoted rate is flat or applied to the outstanding balance. If the offer uses a financing scheme, specify which quoted costs and conditions depend on scheme eligibility.', invoice:'Please quote the service fee and financing charge separately in SGD, and state whether each quoted amount includes any applicable GST. How do you handle a foreign-currency invoice or a debtor that pays after the expected date?'},
+  us: {name:'the United States', currency:'USD', loan:'Please identify the legal provider and describe the product as offered. If you quote a factor instead of annual interest, show the total collection amount, the remittance rule and any process for adjusting payments when sales change.', invoice:'Please distinguish the advance from the purchase price and reserve. Tell us who bears a customer credit loss, which disputed invoices can be charged back and when you can require repurchase.'}
+};
+const productNames = {loan:'business loan', invoice:'invoice finance'};
+const productQuestions = {
+  loan:['Show the gross principal, every amount deducted at funding, and the cash the business would actually receive. Itemise any separately payable fees.', 'Provide a dated schedule of principal, interest and fees, including any final balloon. Which charges can change during the term, and what triggers a change?', 'What would it cost to settle part or all of the balance early? Please identify any security, guarantee or minimum borrowing requirement.'],
+  invoice:['For a representative invoice, show its face value, the advance paid at funding, any reserve held back and the net amount released after customer payment.', 'Which fees depend on the invoice face value, the financed amount or the number of days outstanding? Show a worked calculation at the expected collection date and 30 days later.', 'Who notifies and collects from the customer? Explain how a dispute, late payment or customer default changes the settlement, and identify minimum volume or contract length.']
+};
+let edited = false;
+let draftMarket = 'hk';
+let draftProduct = 'loan';
+function announce(message){byId('status').textContent=message;}
+function writeDraft(){
+  const marketKey=byId('market').value, product=byId('product').value, m=markets[marketKey];
+  const amount=byId('amount'), timing=byId('timing').value;
+  if(!amount.reportValidity()) return;
+  const money=amount.value===''?'':m.currency+' '+new Intl.NumberFormat('en',{maximumFractionDigits:2}).format(amount.valueAsNumber);
+  const date=timing?new Intl.DateTimeFormat('en-GB',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(timing+'T00:00:00Z')):'';
+  const detail=[money?'We need '+money+' in usable proceeds after deductions.':'',date?'Our target date for receiving cleared funds is '+date+'.':''].filter(Boolean).join(' ');
+  const questions=[...productQuestions[product],m[product],'Which documents or checks are needed before funds can clear? Please state how long this quote is valid and distinguish estimates from firm terms.'];
+  const lines=['Request for a written '+productNames[product]+' quote — '+m.currency,'Hello,','Please send a written '+productNames[product]+' quote for a business in '+m.name+', with all amounts identified in '+m.currency+'.'+(detail?' '+detail:''),questions.map((q,i)=>(i+1)+'. '+q).join('\n\n'),'Thank you,','[Your name and business]'];
+  byId('letter').value=lines.join('\n\n'); byId('printLetter').textContent=byId('letter').value;
+  draftMarket=marketKey; draftProduct=product; edited=false; byId('decision').hidden=true; announce('Letter ready to edit.');
+}
+byId('market').addEventListener('change',()=>{byId('currency').textContent='('+markets[byId('market').value].currency+')'; announce('Choose Build letter to apply these details.');});
+byId('product').addEventListener('change',()=>announce('Choose Build letter to apply these details.'));
+byId('build').addEventListener('click',()=>{if(!byId('amount').reportValidity()) return; if(edited){byId('decision').hidden=false;byId('keep').focus();}else writeDraft();});
+byId('replace').addEventListener('click',writeDraft);
+byId('keep').addEventListener('click',()=>{byId('decision').hidden=true;byId('letter').focus();announce('Your edited draft was kept.');});
+byId('letter').addEventListener('input',()=>{edited=true;byId('printLetter').textContent=byId('letter').value;});
+byId('copy').addEventListener('click',async()=>{
+  const letter=byId('letter');
+  letter.focus();letter.select();announce('Letter selected. Use your device’s Copy command if needed.');
+  if(navigator.clipboard){try{await navigator.clipboard.writeText(letter.value);announce('Letter copied.');}catch{/* The selected text remains available for manual copying. */}}
+});
+byId('save').addEventListener('click',()=>{
+  const href=URL.createObjectURL(new Blob([byId('letter').value],{type:'text/plain;charset=utf-8'}));
+  const a=document.createElement('a');a.href=href;a.download='quote-request-'+draftMarket+'-'+draftProduct+'.txt';
+  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),1000);announce('Text file prepared.');
+});
+byId('print').addEventListener('click',()=>{byId('printLetter').textContent=byId('letter').value;window.print();});
+writeDraft();
+</script></body></html>
