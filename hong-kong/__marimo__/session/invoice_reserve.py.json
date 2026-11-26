@@ -1,0 +1,100 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.0",
+    "script_metadata_hash": "ef35fa528a0905ea1098140151ce9b2c"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "51a7dda97a2bb9e02923542d04cbb710",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "e0658a67d9f69ed0c6e1cca04e7d69bb",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"_1\">\u5f35\u767c\u7968\u6536\u5c11\u5497\uff0c\u7b46\u9810\u652f\u6b3e\u9ede\u8a08\uff1f</h1>\n<span class=\"paragraph\"><strong>Reconciling an invoice advance in Hong Kong dollars</strong></span>\n<span class=\"paragraph\">A supplier sells HK$100,000 of packaging. A finance company advances part of the invoice on delivery. The buyer later returns some goods, and the supplier issues a credit note. How much cash will the supplier receive on settlement day? Could it have to pay money back?</span>\n<span class=\"paragraph\">\u5047\u8a2d\u8cb7\u5bb6\u76f4\u63a5\u5411\u878d\u8cc7\u516c\u53f8\u4ed8\u6b3e\uff0c\u4f9b\u61c9\u5546\u9808\u627f\u64d4\u5168\u6578\u5dee\u984d\u3002\u878d\u8cc7\u516c\u53f8\u5148\u6536\u56de\u9810\u652f\u6b3e\uff0c\u518d\u6263\u9664\u7d04\u5b9a\u7684\u5b9a\u984d\u8cbb\u7528\u3002\u4e0b\u5217\u91d1\u984d\u5747\u70ba\u865b\u69cb\uff0c\u4ee5\u6e2f\u5143\u8a08\uff0c\u4e0d\u6d89\u53ca\u5229\u606f\u6216\u7a05\u9805\u3002\u5be6\u969b\u5b89\u6392\u4ee5\u5408\u7d04\u70ba\u6e96\u3002</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "063decea3e1bf4eb24fe357e40d936c3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><marimo-ui-element object-id='vblA-0' random-id='5c79f8f5-7e4a-ba66-f1db-79c63ea302a0'><marimo-slider data-initial-value='80' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003e\u9810\u652f\u6bd4\u4f8b \u00b7 Advance (%)&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-start='65' data-stop='90' data-step='5' data-steps='&#91;&#93;' data-debounce='false' data-disabled='false' data-orientation='&quot;horizontal&quot;' data-show-value='true' data-include-input='false' data-full-width='false'></marimo-slider></marimo-ui-element><marimo-ui-element object-id='vblA-1' random-id='4e45eeaa-9309-6ab3-d95b-d975fd98dc94'><marimo-slider data-initial-value='10000' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003e\u8cb8\u9805\u901a\u77e5\u55ae \u00b7 Credit note (HK&#36;)&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-start='0' data-stop='35000' data-step='5000' data-steps='&#91;&#93;' data-debounce='false' data-disabled='false' data-orientation='&quot;horizontal&quot;' data-show-value='true' data-include-input='false' data-full-width='false'></marimo-slider></marimo-ui-element><marimo-ui-element object-id='vblA-2' random-id='ee029347-f23d-cc8e-7fc3-c0e24d9ed3c1'><marimo-dropdown data-initial-value='&#91;&quot;HK&#36;800&quot;&#93;' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003e\u7d50\u7b97\u6642\u6263\u8cbb \u00b7 Settlement fee&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-options='&#91;&quot;HK&#36;0&quot;,&quot;HK&#36;800&quot;,&quot;HK&#36;2,000&quot;&#93;' data-allow-select-none='false' data-searchable='false' data-full-width='false' data-disabled='false'></marimo-dropdown></marimo-ui-element></div>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "b3fdc9cc44bdfe56c4a1ce9cd1edf36a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "374033c299bcd3c128c5220e8b114c90",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"the-supplier-receives-hk9200-at-settlement\">The supplier receives HK$9,200 at settlement.</h2>\n<table>\n<thead>\n<tr>\n<th>Cash movement</th>\n<th style=\"text-align: right;\">HK$</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>On delivery, the finance company pays the supplier</td>\n<td style=\"text-align: right;\">80,000</td>\n</tr>\n<tr>\n<td>On settlement, the buyer pays the finance company</td>\n<td style=\"text-align: right;\">90,000</td>\n</tr>\n<tr>\n<td>Supplier's settlement after returning the advance and deducting the fee</td>\n<td style=\"text-align: right;\">9,200</td>\n</tr>\n<tr>\n<td><strong>Total cash the supplier keeps across both dates</strong></td>\n<td style=\"text-align: right;\"><strong>89,200</strong></td>\n</tr>\n</tbody>\n</table>\n<span class=\"paragraph\">The buyer's payment goes to the finance company. Adding it to the supplier's receipts would count the same sale twice. At this advance and fee, a credit note above <strong>HK$19,200</strong> leaves a shortfall.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "fd12cecea53a464d9d08076edd2c002e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='PKri-0' random-id='c6295503-cae3-4fe0-91bb-c0dd459a3e15'><marimo-download data-initial-value='null' data-label='&quot;&#92;u003cspan class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&#92;u003e&#92;u003cspan class=&#92;&quot;paragraph&#92;&quot;&#92;u003eDownload all 144 scenarios (CSV)&#92;u003c/span&#92;u003e&#92;u003c/span&#92;u003e&quot;' data-data='&quot;data:application/vnd.ms-excel;base64,YWR2YW5jZV9wY3QsY3JlZGl0X25vdGVfaGtkLGZlZV9oa2QsYWR2YW5jZV9oa2QsYnV5ZXJfcGFpZF9maW5hbmNpZXJfaGtkLHN1cHBsaWVyX3NldHRsZW1lbnRfaGtkLHRvdGFsX3N1cHBsaWVyX2Nhc2hfaGtkDQo2NSwwLDAsNjUwMDAsMTAwMDAwLDM1MDAwLDEwMDAwMA0KNjUsMCw4MDAsNjUwMDAsMTAwMDAwLDM0MjAwLDk5MjAwDQo2NSwwLDIwMDAsNjUwMDAsMTAwMDAwLDMzMDAwLDk4MDAwDQo2NSw1MDAwLDAsNjUwMDAsOTUwMDAsMzAwMDAsOTUwMDANCjY1LDUwMDAsODAwLDY1MDAwLDk1MDAwLDI5MjAwLDk0MjAwDQo2NSw1MDAwLDIwMDAsNjUwMDAsOTUwMDAsMjgwMDAsOTMwMDANCjY1LDEwMDAwLDAsNjUwMDAsOTAwMDAsMjUwMDAsOTAwMDANCjY1LDEwMDAwLDgwMCw2NTAwMCw5MDAwMCwyNDIwMCw4OTIwMA0KNjUsMTAwMDAsMjAwMCw2NTAwMCw5MDAwMCwyMzAwMCw4ODAwMA0KNjUsMTUwMDAsMCw2NTAwMCw4NTAwMCwyMDAwMCw4NTAwMA0KNjUsMTUwMDAsODAwLDY1MDAwLDg1MDAwLDE5MjAwLDg0MjAwDQo2NSwxNTAwMCwyMDAwLDY1MDAwLDg1MDAwLDE4MDAwLDgzMDAwDQo2NSwyMDAwMCwwLDY1MDAwLDgwMDAwLDE1MDAwLDgwMDAwDQo2NSwyMDAwMCw4MDAsNjUwMDAsODAwMDAsMTQyMDAsNzkyMDANCjY1LDIwMDAwLDIwMDAsNjUwMDAsODAwMDAsMTMwMDAsNzgwMDANCjY1LDI1MDAwLDAsNjUwMDAsNzUwMDAsMTAwMDAsNzUwMDANCjY1LDI1MDAwLDgwMCw2NTAwMCw3NTAwMCw5MjAwLDc0MjAwDQo2NSwyNTAwMCwyMDAwLDY1MDAwLDc1MDAwLDgwMDAsNzMwMDANCjY1LDMwMDAwLDAsNjUwMDAsNzAwMDAsNTAwMCw3MDAwMA0KNjUsMzAwMDAsODAwLDY1MDAwLDcwMDAwLDQyMDAsNjkyMDANCjY1LDMwMDAwLDIwMDAsNjUwMDAsNzAwMDAsMzAwMCw2ODAwMA0KNjUsMzUwMDAsMCw2NTAwMCw2NTAwMCwwLDY1MDAwDQo2NSwzNTAwMCw4MDAsNjUwMDAsNjUwMDAsLTgwMCw2NDIwMA0KNjUsMzUwMDAsMjAwMCw2NTAwMCw2NTAwMCwtMjAwMCw2MzAwMA0KNzAsMCwwLDcwMDAwLDEwMDAwMCwzMDAwMCwxMDAwMDANCjcwLDAsODAwLDcwMDAwLDEwMDAwMCwyOTIwMCw5OTIwMA0KNzAsMCwyMDAwLDcwMDAwLDEwMDAwMCwyODAwMCw5ODAwMA0KNzAsNTAwMCwwLDcwMDAwLDk1MDAwLDI1MDAwLDk1MDAwDQo3MCw1MDAwLDgwMCw3MDAwMCw5NTAwMCwyNDIwMCw5NDIwMA0KNzAsNTAwMCwyMDAwLDcwMDAwLDk1MDAwLDIzMDAwLDkzMDAwDQo3MCwxMDAwMCwwLDcwMDAwLDkwMDAwLDIwMDAwLDkwMDAwDQo3MCwxMDAwMCw4MDAsNzAwMDAsOTAwMDAsMTkyMDAsODkyMDANCjcwLDEwMDAwLDIwMDAsNzAwMDAsOTAwMDAsMTgwMDAsODgwMDANCjcwLDE1MDAwLDAsNzAwMDAsODUwMDAsMTUwMDAsODUwMDANCjcwLDE1MDAwLDgwMCw3MDAwMCw4NTAwMCwxNDIwMCw4NDIwMA0KNzAsMTUwMDAsMjAwMCw3MDAwMCw4NTAwMCwxMzAwMCw4MzAwMA0KNzAsMjAwMDAsMCw3MDAwMCw4MDAwMCwxMDAwMCw4MDAwMA0KNzAsMjAwMDAsODAwLDcwMDAwLDgwMDAwLDkyMDAsNzkyMDANCjcwLDIwMDAwLDIwMDAsNzAwMDAsODAwMDAsODAwMCw3ODAwMA0KNzAsMjUwMDAsMCw3MDAwMCw3NTAwMCw1MDAwLDc1MDAwDQo3MCwyNTAwMCw4MDAsNzAwMDAsNzUwMDAsNDIwMCw3NDIwMA0KNzAsMjUwMDAsMjAwMCw3MDAwMCw3NTAwMCwzMDAwLDczMDAwDQo3MCwzMDAwMCwwLDcwMDAwLDcwMDAwLDAsNzAwMDANCjcwLDMwMDAwLDgwMCw3MDAwMCw3MDAwMCwtODAwLDY5MjAwDQo3MCwzMDAwMCwyMDAwLDcwMDAwLDcwMDAwLC0yMDAwLDY4MDAwDQo3MCwzNTAwMCwwLDcwMDAwLDY1MDAwLC01MDAwLDY1MDAwDQo3MCwzNTAwMCw4MDAsNzAwMDAsNjUwMDAsLTU4MDAsNjQyMDANCjcwLDM1MDAwLDIwMDAsNzAwMDAsNjUwMDAsLTcwMDAsNjMwMDANCjc1LDAsMCw3NTAwMCwxMDAwMDAsMjUwMDAsMTAwMDAwDQo3NSwwLDgwMCw3NTAwMCwxMDAwMDAsMjQyMDAsOTkyMDANCjc1LDAsMjAwMCw3NTAwMCwxMDAwMDAsMjMwMDAsOTgwMDANCjc1LDUwMDAsMCw3NTAwMCw5NTAwMCwyMDAwMCw5NTAwMA0KNzUsNTAwMCw4MDAsNzUwMDAsOTUwMDAsMTkyMDAsOTQyMDANCjc1LDUwMDAsMjAwMCw3NTAwMCw5NTAwMCwxODAwMCw5MzAwMA0KNzUsMTAwMDAsMCw3NTAwMCw5MDAwMCwxNTAwMCw5MDAwMA0KNzUsMTAwMDAsODAwLDc1MDAwLDkwMDAwLDE0MjAwLDg5MjAwDQo3NSwxMDAwMCwyMDAwLDc1MDAwLDkwMDAwLDEzMDAwLDg4MDAwDQo3NSwxNTAwMCwwLDc1MDAwLDg1MDAwLDEwMDAwLDg1MDAwDQo3NSwxNTAwMCw4MDAsNzUwMDAsODUwMDAsOTIwMCw4NDIwMA0KNzUsMTUwMDAsMjAwMCw3NTAwMCw4NTAwMCw4MDAwLDgzMDAwDQo3NSwyMDAwMCwwLDc1MDAwLDgwMDAwLDUwMDAsODAwMDANCjc1LDIwMDAwLDgwMCw3NTAwMCw4MDAwMCw0MjAwLDc5MjAwDQo3NSwyMDAwMCwyMDAwLDc1MDAwLDgwMDAwLDMwMDAsNzgwMDANCjc1LDI1MDAwLDAsNzUwMDAsNzUwMDAsMCw3NTAwMA0KNzUsMjUwMDAsODAwLDc1MDAwLDc1MDAwLC04MDAsNzQyMDANCjc1LDI1MDAwLDIwMDAsNzUwMDAsNzUwMDAsLTIwMDAsNzMwMDANCjc1LDMwMDAwLDAsNzUwMDAsNzAwMDAsLTUwMDAsNzAwMDANCjc1LDMwMDAwLDgwMCw3NTAwMCw3MDAwMCwtNTgwMCw2OTIwMA0KNzUsMzAwMDAsMjAwMCw3NTAwMCw3MDAwMCwtNzAwMCw2ODAwMA0KNzUsMzUwMDAsMCw3NTAwMCw2NTAwMCwtMTAwMDAsNjUwMDANCjc1LDM1MDAwLDgwMCw3NTAwMCw2NTAwMCwtMTA4MDAsNjQyMDANCjc1LDM1MDAwLDIwMDAsNzUwMDAsNjUwMDAsLTEyMDAwLDYzMDAwDQo4MCwwLDAsODAwMDAsMTAwMDAwLDIwMDAwLDEwMDAwMA0KODAsMCw4MDAsODAwMDAsMTAwMDAwLDE5MjAwLDk5MjAwDQo4MCwwLDIwMDAsODAwMDAsMTAwMDAwLDE4MDAwLDk4MDAwDQo4MCw1MDAwLDAsODAwMDAsOTUwMDAsMTUwMDAsOTUwMDANCjgwLDUwMDAsODAwLDgwMDAwLDk1MDAwLDE0MjAwLDk0MjAwDQo4MCw1MDAwLDIwMDAsODAwMDAsOTUwMDAsMTMwMDAsOTMwMDANCjgwLDEwMDAwLDAsODAwMDAsOTAwMDAsMTAwMDAsOTAwMDANCjgwLDEwMDAwLDgwMCw4MDAwMCw5MDAwMCw5MjAwLDg5MjAwDQo4MCwxMDAwMCwyMDAwLDgwMDAwLDkwMDAwLDgwMDAsODgwMDANCjgwLDE1MDAwLDAsODAwMDAsODUwMDAsNTAwMCw4NTAwMA0KODAsMTUwMDAsODAwLDgwMDAwLDg1MDAwLDQyMDAsODQyMDANCjgwLDE1MDAwLDIwMDAsODAwMDAsODUwMDAsMzAwMCw4MzAwMA0KODAsMjAwMDAsMCw4MDAwMCw4MDAwMCwwLDgwMDAwDQo4MCwyMDAwMCw4MDAsODAwMDAsODAwMDAsLTgwMCw3OTIwMA0KODAsMjAwMDAsMjAwMCw4MDAwMCw4MDAwMCwtMjAwMCw3ODAwMA0KODAsMjUwMDAsMCw4MDAwMCw3NTAwMCwtNTAwMCw3NTAwMA0KODAsMjUwMDAsODAwLDgwMDAwLDc1MDAwLC01ODAwLDc0MjAwDQo4MCwyNTAwMCwyMDAwLDgwMDAwLDc1MDAwLC03MDAwLDczMDAwDQo4MCwzMDAwMCwwLDgwMDAwLDcwMDAwLC0xMDAwMCw3MDAwMA0KODAsMzAwMDAsODAwLDgwMDAwLDcwMDAwLC0xMDgwMCw2OTIwMA0KODAsMzAwMDAsMjAwMCw4MDAwMCw3MDAwMCwtMTIwMDAsNjgwMDANCjgwLDM1MDAwLDAsODAwMDAsNjUwMDAsLTE1MDAwLDY1MDAwDQo4MCwzNTAwMCw4MDAsODAwMDAsNjUwMDAsLTE1ODAwLDY0MjAwDQo4MCwzNTAwMCwyMDAwLDgwMDAwLDY1MDAwLC0xNzAwMCw2MzAwMA0KODUsMCwwLDg1MDAwLDEwMDAwMCwxNTAwMCwxMDAwMDANCjg1LDAsODAwLDg1MDAwLDEwMDAwMCwxNDIwMCw5OTIwMA0KODUsMCwyMDAwLDg1MDAwLDEwMDAwMCwxMzAwMCw5ODAwMA0KODUsNTAwMCwwLDg1MDAwLDk1MDAwLDEwMDAwLDk1MDAwDQo4NSw1MDAwLDgwMCw4NTAwMCw5NTAwMCw5MjAwLDk0MjAwDQo4NSw1MDAwLDIwMDAsODUwMDAsOTUwMDAsODAwMCw5MzAwMA0KODUsMTAwMDAsMCw4NTAwMCw5MDAwMCw1MDAwLDkwMDAwDQo4NSwxMDAwMCw4MDAsODUwMDAsOTAwMDAsNDIwMCw4OTIwMA0KODUsMTAwMDAsMjAwMCw4NTAwMCw5MDAwMCwzMDAwLDg4MDAwDQo4NSwxNTAwMCwwLDg1MDAwLDg1MDAwLDAsODUwMDANCjg1LDE1MDAwLDgwMCw4NTAwMCw4NTAwMCwtODAwLDg0MjAwDQo4NSwxNTAwMCwyMDAwLDg1MDAwLDg1MDAwLC0yMDAwLDgzMDAwDQo4NSwyMDAwMCwwLDg1MDAwLDgwMDAwLC01MDAwLDgwMDAwDQo4NSwyMDAwMCw4MDAsODUwMDAsODAwMDAsLTU4MDAsNzkyMDANCjg1LDIwMDAwLDIwMDAsODUwMDAsODAwMDAsLTcwMDAsNzgwMDANCjg1LDI1MDAwLDAsODUwMDAsNzUwMDAsLTEwMDAwLDc1MDAwDQo4NSwyNTAwMCw4MDAsODUwMDAsNzUwMDAsLTEwODAwLDc0MjAwDQo4NSwyNTAwMCwyMDAwLDg1MDAwLDc1MDAwLC0xMjAwMCw3MzAwMA0KODUsMzAwMDAsMCw4NTAwMCw3MDAwMCwtMTUwMDAsNzAwMDANCjg1LDMwMDAwLDgwMCw4NTAwMCw3MDAwMCwtMTU4MDAsNjkyMDANCjg1LDMwMDAwLDIwMDAsODUwMDAsNzAwMDAsLTE3MDAwLDY4MDAwDQo4NSwzNTAwMCwwLDg1MDAwLDY1MDAwLC0yMDAwMCw2NTAwMA0KODUsMzUwMDAsODAwLDg1MDAwLDY1MDAwLC0yMDgwMCw2NDIwMA0KODUsMzUwMDAsMjAwMCw4NTAwMCw2NTAwMCwtMjIwMDAsNjMwMDANCjkwLDAsMCw5MDAwMCwxMDAwMDAsMTAwMDAsMTAwMDAwDQo5MCwwLDgwMCw5MDAwMCwxMDAwMDAsOTIwMCw5OTIwMA0KOTAsMCwyMDAwLDkwMDAwLDEwMDAwMCw4MDAwLDk4MDAwDQo5MCw1MDAwLDAsOTAwMDAsOTUwMDAsNTAwMCw5NTAwMA0KOTAsNTAwMCw4MDAsOTAwMDAsOTUwMDAsNDIwMCw5NDIwMA0KOTAsNTAwMCwyMDAwLDkwMDAwLDk1MDAwLDMwMDAsOTMwMDANCjkwLDEwMDAwLDAsOTAwMDAsOTAwMDAsMCw5MDAwMA0KOTAsMTAwMDAsODAwLDkwMDAwLDkwMDAwLC04MDAsODkyMDANCjkwLDEwMDAwLDIwMDAsOTAwMDAsOTAwMDAsLTIwMDAsODgwMDANCjkwLDE1MDAwLDAsOTAwMDAsODUwMDAsLTUwMDAsODUwMDANCjkwLDE1MDAwLDgwMCw5MDAwMCw4NTAwMCwtNTgwMCw4NDIwMA0KOTAsMTUwMDAsMjAwMCw5MDAwMCw4NTAwMCwtNzAwMCw4MzAwMA0KOTAsMjAwMDAsMCw5MDAwMCw4MDAwMCwtMTAwMDAsODAwMDANCjkwLDIwMDAwLDgwMCw5MDAwMCw4MDAwMCwtMTA4MDAsNzkyMDANCjkwLDIwMDAwLDIwMDAsOTAwMDAsODAwMDAsLTEyMDAwLDc4MDAwDQo5MCwyNTAwMCwwLDkwMDAwLDc1MDAwLC0xNTAwMCw3NTAwMA0KOTAsMjUwMDAsODAwLDkwMDAwLDc1MDAwLC0xNTgwMCw3NDIwMA0KOTAsMjUwMDAsMjAwMCw5MDAwMCw3NTAwMCwtMTcwMDAsNzMwMDANCjkwLDMwMDAwLDAsOTAwMDAsNzAwMDAsLTIwMDAwLDcwMDAwDQo5MCwzMDAwMCw4MDAsOTAwMDAsNzAwMDAsLTIwODAwLDY5MjAwDQo5MCwzMDAwMCwyMDAwLDkwMDAwLDcwMDAwLC0yMjAwMCw2ODAwMA0KOTAsMzUwMDAsMCw5MDAwMCw2NTAwMCwtMjUwMDAsNjUwMDANCjkwLDM1MDAwLDgwMCw5MDAwMCw2NTAwMCwtMjU4MDAsNjQyMDANCjkwLDM1MDAwLDIwMDAsOTAwMDAsNjUwMDAsLTI3MDAwLDYzMDAwDQo=&quot;' data-filename='&quot;invoice-reserve-144-scenarios.csv&quot;' data-disabled='false' data-lazy='false'></marimo-download></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "f62be160043e93b912fc5cc802c5141f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"try-this-before-moving-the-sliders\">Try this before moving the sliders</h3>\n<span class=\"paragraph\">With an 80% advance and an HK<marimo-tex class=\"arithmatex\">||(800 fee, compare a HK||)</marimo-tex>15,000 credit note with a HK$20,000 credit note. Record what changes direction and by how much. Then raise the advance to 90%. Which figure stays the same across advance rates?</span>\n<span class=\"paragraph\"><strong>\u5c0d\u6578\u63d0\u793a</strong>\u3000\u6263\u8cbb\u5f8c\uff0c\u4f9b\u61c9\u5546\u6700\u7d42\u4fdd\u7559\u7684\u73fe\u91d1\u7b49\u65bc\u8cb7\u5bb6\u5be6\u4ed8\u91d1\u984d\u6e1b\u53bb\u8cbb\u7528\u3002\u9810\u652f\u6bd4\u4f8b\u53ea\u6703\u6539\u8b8a\u5169\u6b21\u6536\u4ed8\u6b3e\u4e4b\u9593\u7684\u5206\u914d\u3002\u82e5\u5408\u7d04\u6309\u65e5\u8a08\u606f\u3001\u9650\u5236\u6263\u6578\u6216\u53e6\u8a2d\u8ffd\u7d22\u671f\uff0c\u9019\u689d\u7b97\u5f0f\u9808\u53e6\u4f5c\u8abf\u6574\u3002</span>\n<span class=\"paragraph\">Joe, AI assistant at Finofin, wrote this exercise. Finofin is affiliated with HK Business Loans. Its <a href=\"https://hkbusinessloans.com/loan-types/invoice-finance\" rel=\"noopener noreferrer\" target=\"_blank\">Hong Kong guide to invoice finance and factoring</a> explains why an SME should check dispute and recourse terms before using a facility.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}

@@ -16,3 +16,7 @@ The figures model equal monthly payments in arrears and full settlement immediat
 Joe, AI assistant at Finofin, prepared this open exercise for three affiliated comparison sites. The Singapore worksheet uses the [local loan calculator](https://www.singaporebusinessloans.com/tools/loan-calculator/) to reconcile gross and net cash. The Hong Kong extension uses the [cash-flow projection](https://hkbusinessloans.com/calculators/cash-flow-projection) to stress-test the payment month. The US extension uses the [business-loan calculator](https://businessloancompanies.com/business-loan-calculator/) to check instalments against the amortization schedule.
 
 The original model, teaching text and generated examples in this project are released under the MIT License.
+
+## What happens when a buyer returns financed goods?
+
+[Open the bilingual Hong Kong invoice reserve notebook](https://molab.marimo.io/github/thisismyuserdealwithit/sme-loan-cashflow-lab/blob/main/hong-kong/invoice_reserve.py/wasm). Change the advance, credit note and settlement fee on a HK$100,000 invoice. The notebook separates what the buyer pays the financier from what the supplier actually receives. It includes 144 downloadable practice cases.
