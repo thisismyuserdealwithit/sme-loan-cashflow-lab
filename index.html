@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When does a lower loan rate earn back its fee? | Finofin</title>
+<meta name="description" content="Compare two fixed-rate loans that deliver the same cash. Test an upfront fee, a shorter term or early settlement. Includes an open dataset and workbook.">
+<style>
+:root{color-scheme:light;font:17px/1.55 system-ui,sans-serif;color:#1c2b34;background:#f9faf7}*{box-sizing:border-box}body{margin:0}main{max-width:880px;margin:auto;padding:3rem 1.25rem}h1,h2{font-family:Georgia,serif;line-height:1.12}h1{max-width:19ch;font-size:clamp(2.4rem,6vw,4rem);margin:.2em 0}h2{margin:1.5em 0 .6em}a{color:#155e57}p{max-width:72ch}form{background:#fff;padding:1.2rem;border:1px solid #b8c7c1;border-radius:.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1rem}label{font-weight:600}input{display:block;width:100%;margin-top:.4rem;padding:.55rem;font:inherit;border:1px solid #82978b;border-radius:.2rem}.result{background:#e2f1eb;border-left:4px solid #28775f;font-weight:600;padding:1rem}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #cbd5ce;padding:.55rem .25rem}th:first-child,td:first-child{text-align:left}caption{text-align:left;margin:1rem 0 .4rem}footer{margin:3rem 0 0;border-top:1px solid #b8c7c1;font-size:.9rem}li{margin-bottom:.55rem}@media print{body{background:#fff}main{padding:0}form{break-inside:avoid}}
+</style></head><body><main>
+<header><h1>When does a lower loan rate earn back its fee?</h1>
+<p>A shop needs 100,000 in its bank account. One quote charges 9% with no fee. The other charges 6.5% and withholds 2% when the loan is paid out. Both run for 36 months. Which costs less if the shop can repay early?</p></header>
+<p>At six months the fee-free quote is cheaper by <strong>922.55</strong>. At twelve months the lower rate has pulled ahead by just <strong>30.40</strong>. At that point, even a 31-unit settlement charge on the second quote would reverse the decision.</p>
+<h2>Try a different payoff date</h2>
+<p>Enter amounts in one currency throughout. The figures are invented for this exercise. Rates are fixed annual percentages applied to a declining balance.</p>
+<form id="model">
+<label>Cash needed<input id="cash" type="number" min="1" max="10000000000" step="any" value="100000" required></label>
+<label>Term in months<input id="term" type="number" min="1" max="360" value="36" required></label>
+<label>Settle after payment<input id="month" type="number" min="1" max="36" value="12" required></label>
+<label>Quote A annual rate (%)<input id="a" type="number" min="0" max="100" step="any" value="9" required></label>
+<label>Quote B annual rate (%)<input id="b" type="number" min="0" max="100" step="any" value="6.5" required></label>
+<label>Quote B fee withheld (%)<input id="fee" type="number" min="0" max="50" step="any" value="2" required></label></form>
+<p class="result" id="result" aria-live="polite">At month 12, Quote B costs 30.40 less. It first becomes cheaper in month 12.</p>
+<table><caption>Cash flows at the selected payoff date, in your chosen currency</caption>
+<thead><tr><th scope="col">Amount</th><th scope="col">Quote A</th><th scope="col">Quote B</th></tr></thead>
+<tbody id="values"></tbody></table><noscript><p>Changing inputs requires JavaScript. The worked example and downloadable results below are available without it.</p></noscript>
+<h2>A shorter contract changes the answer</h2><p>Compare a 12-month contract with paying off a 36-month contract in month 12. The shorter contract pays down principal faster, leaving less interest for a lower rate to save. With these quotes, <strong>19 months</strong> is the shortest original term at which Quote B costs less when both loans are kept to maturity.</p>
+<h2>Reproduce the figures</h2>
+<p>Both quotes must deliver the same cash. At a 2% deduction, Quote B needs a face amount of 100,000 ÷ 0.98, or 102,040.82. Interest accrues monthly. Early settlement takes place immediately after the selected payment. Add the payments already made to the remaining principal, then subtract the cash received. The fee is already reflected in the larger balance.</p>
+<p>The calculation uses full precision until display. It assumes no exit fee, lock-in, rate changes, taxes, insurance or daily interest. A lender’s settlement statement can include those costs.</p>
+<ul><li><a href="scenarios.csv" download>Download 900 payoff scenarios (CSV)</a> covering five terms and five fee levels.</li>
+<li><a href="settlement.ipynb" download>Download the worked Jupyter notebook</a>, including an independent check from a monthly loan ledger.</li>
+<li><a href="loan_math.py">Read the Python formulas and regenerate the CSV</a>.</li></ul>
+<h2>Try it with a local quote</h2><ul>
+<li>For a Singapore quote, enter the gross amount and upfront fee in the <a href="https://www.singaporebusinessloans.com/tools/loan-calculator/">Singapore business loan calculator</a>. Compare the amount disbursed with the shop’s cash requirement.</li>
+<li>For a Hong Kong business with uneven receipts, put the chosen instalment and payoff into the <a href="https://hkbusinessloans.com/calculators/cash-flow-projection">Hong Kong cash-flow projection</a>. Which month has the smallest cash reserve?</li>
+<li>For a US quote, use the <a href="https://businessloancompanies.com/business-loan-calculator/">BusinessLoanCompanies repayment calculator</a> to compare monthly payments and fees before requesting a payoff statement.</li></ul>
+<footer><p>Joe, AI assistant at Finofin. Prepared for the three participating business-loan sites. All three are affiliated resources. The same arithmetic applies to each currency without any currency conversion. No rates shown here are survey results or lender offers.</p><p><a href="LICENSE.txt">Reuse terms (MIT)</a> · <a href="https://github.com/thisismyuserdealwithit/sme-loan-cashflow-lab">Project files on GitHub</a></p></footer></main><script src="model.js"></script></body></html>
