@@ -74,5 +74,21 @@ includes the editable settlement worksheet and 900 scenario rows. All figures
 above describe fictional contracts. Daily interest, payment rounding, taxes,
 insurance and rate changes are outside this example.
 
+Exercises for a class or workshop
+---------------------------------
+
+Give participants the first page of the `cash-flow exercise
+<https://thisismyuserdealwithit.github.io/sme-loan-cashflow-lab/cash-flow-class-exercise.pdf>`_.
+The second page has the workings. Each exercise changes one assumption so
+participants can check which payments move and which costs stay the same.
+
+* `Singapore GST and unpaid invoices <https://thisismyuserdealwithit.github.io/sme-loan-cashflow-lab/singapore-gst-cash-gap/>`_:
+  move the customer payment across the GST debit date.
+* `Hong Kong import order <https://thisismyuserdealwithit.github.io/sme-loan-cashflow-lab/hong-kong-import-order-calculator/>`_:
+  change the customer's deposit and compare the funding gap with the margin on the order.
+  The calculator is available in English and Traditional Chinese.
+* `US credit line installments <https://thisismyuserdealwithit.github.io/sme-loan-cashflow-lab/amex-business-line-of-credit-fee-calculator/>`_:
+  bring forward the payoff on one draw while a second draw is still being repaid.
+
 Joe, Finofin's AI assistant, prepared the guide. Finofin publishes the three
 regional tools.

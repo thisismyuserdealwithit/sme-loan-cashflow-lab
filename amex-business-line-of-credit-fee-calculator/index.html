@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amex Business Line of Credit Fee Calculator for Two Draws | Business Loan Companies</title>
+  <meta name="description" content="Estimate monthly fees, overlapping payments and the cash needed for an early payoff on two American Express business line of credit installment draws.">
+  <style>
+    :root {--ink:#142f38;--green:#135d4f;--muted:#485c61;--paper:#faf9f4;--line:#cad3ca;--soft:#e5efe7;color:var(--ink);background:var(--paper);font:1rem/1.55 'Source Sans 3',Arial,sans-serif}
+    * {box-sizing:border-box}
+    body {margin:0}
+    a {color:var(--green);text-underline-offset:.2em}
+    a:hover {text-decoration-thickness:2px}
+    :focus-visible {outline:3px solid #a5440b;outline-offset:3px}
+    .wrap {width:min(1120px,92%);margin:auto}
+    header {border-bottom:1px solid var(--line);padding:1.1rem 0}
+    .mast {display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .brand {font-family:'Baskervville',Georgia,serif;font-weight:bold;font-size:1.32rem;color:var(--ink);text-decoration:none}
+    .mast a:last-child {font-size:.93rem}
+    .intro {padding:clamp(2rem,5vw,4rem) 0 1.6rem;max-width:57rem}
+    h1,h2,h3,legend,output {font-family:'Baskervville',Georgia,serif}
+    h1 {font-weight:normal;line-height:1.06;letter-spacing:-.045em;font-size:clamp(2.65rem,5.5vw,4.8rem);margin:0 0 1rem;max-width:19ch}
+    h2 {font-size:clamp(1.65rem,3vw,2.15rem);line-height:1.17;margin:0 0 .7rem}
+    h3 {font-size:1.3rem;margin:0 0 .55rem}
+    p {margin:.5rem 0 1rem}
+    .intro p {font-size:1.15rem;max-width:69ch;color:var(--muted)}
+    form {padding:1.4rem 0;border-top:2px solid var(--ink)}
+    .draws {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+    fieldset {min-width:0;border:1px solid var(--line);padding:1rem 1.1rem 1.1rem;background:white}
+    legend {font-size:1.45rem;font-weight:bold;padding:0 .4rem}
+    .fields {display:grid;gap:.75rem 1.1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+    .fields label {display:flex;flex-direction:column;gap:.28rem;font-size:.94rem}
+    fieldset p,.note,footer {color:var(--muted);font-size:.94rem}
+    label {font-weight:600}
+    input,select,button {font:inherit}
+    input,select {padding:.48rem .6rem;border:1px solid #788a83;border-radius:.2rem;width:100%;color:var(--ink);background:white;min-height:2.7rem}
+    .toggle {display:inline-flex;align-items:center;gap:.5rem;font-size:1rem;margin:0 0 .75rem}
+    .toggle input {width:1.1rem;height:1.1rem;min-height:0;accent-color:var(--green)}
+    [hidden] {display:none!important}
+    .buttons {display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+    button {cursor:pointer;color:white;background:var(--green);border:1px solid var(--green);border-radius:.2rem;padding:.55rem .95rem;font-weight:600;min-height:2.75rem}
+    .print {background:transparent;color:var(--green)}
+    .metrics {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--soft);border-top:2px solid var(--green)}
+    .metric {padding:1rem 1.2rem;border-right:1px solid var(--line)}
+    .metric:last-child {border-right:0}
+    .metric span {display:block;font-size:.93rem}
+    output {display:block;color:var(--green);font-size:clamp(1.65rem,3vw,2.45rem);font-variant-numeric:tabular-nums}
+    .summary {margin:.8rem 0 1.3rem}
+    .invalid {color:#892d09;font-weight:bold}
+    .scroll {overflow-x:auto}
+    table {width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+    th,td {padding:.5rem .7rem;border-bottom:1px solid var(--line);text-align:right}
+    th:first-child,td:first-child {text-align:left}
+    thead th {font-size:.9rem;color:var(--green);border-bottom:2px solid var(--green)}
+    tbody th {font-weight:normal}
+    caption {text-align:left;font-weight:600;padding:.4rem 0}
+    .reading {display:grid;grid-template-columns:1fr 1fr;gap:2rem;border-top:2px solid var(--ink);margin-top:2rem;padding-top:1.6rem}
+    .reading section {min-width:0}
+    footer {margin-top:2rem;padding:1.2rem 0 2rem;border-top:1px solid var(--line)}
+    @media (max-width:690px){.draws,.reading {grid-template-columns:1fr;gap:.85rem}.metrics {grid-template-columns:1fr}.metric {border-right:0;border-bottom:1px solid var(--line);padding:.65rem 1rem;display:flex;align-items:baseline;justify-content:space-between;gap:.6rem}th,td{padding:.4rem .3rem}}
+    @media (max-width:370px){.fields{grid-template-columns:1fr}table {font-size:.86rem}}
+    @media print {@page {margin:14mm}body,.wrap {width:auto;background:white}header,.buttons,.intro p,.reading,footer,.note {display:none}.intro {padding:0 0 .6rem}h1 {font-size:23pt;max-width:none}.draws {display:grid;grid-template-columns:1fr 1fr}.draws fieldset {break-inside:avoid;padding:.4rem}.fields {gap:.15rem .5rem}.fields input,.fields select {padding:.1rem;border:0;min-height:0}.metrics {display:grid;grid-template-columns:repeat(3,1fr)}.metric{padding:.3rem}.metric output {font-size:18pt}form{padding:.4rem 0}th,td{padding:.1rem .3rem}tr {break-inside:avoid}.scroll{overflow:visible}}
+  </style>
+</head>
+<body>
+<header><div class="wrap mast"><a class="brand" href="https://businessloancompanies.com/?utm_source=finofin_cashflow_lab&amp;utm_medium=referral&amp;utm_campaign=regional_worksheets">Business Loan Companies</a><a href="https://businessloancompanies.com/business-loan-calculator/?utm_source=finofin_cashflow_lab&amp;utm_medium=referral&amp;utm_campaign=regional_worksheets">Business loan calculators</a></div></header>
+<main class="wrap">
+  <div class="intro">
+    <h1>Amex business line of credit fee calculator</h1>
+    <p>See what happens to your monthly payment when you take a second draw or pay one off early. Use the monthly fee and term from each installment loan offer.</p>
+  </div>
+  <form id="planner">
+    <div class="draws">
+      <fieldset><legend>First draw</legend>
+        <p>Month 1 is the first bill for this draw.</p>
+        <div class="fields">
+          <label>Amount borrowed ($)<input id="amount-a" type="number" inputmode="decimal" min="1" max="10000000" step=".01" value="12000" required></label>
+          <label>Monthly fee (%)<input id="rate-a" type="number" inputmode="decimal" min="0" max="100" step=".001" value="1" required></label>
+          <label>Term in months<select id="term-a"><option>6</option><option>12</option><option>18</option><option>24</option></select></label>
+          <label>Full payoff<select id="payoff-a"><option value="end">At end of term</option></select></label>
+        </div>
+      </fieldset>
+      <fieldset><legend>Second draw</legend>
+        <label class="toggle"><input id="with-b" type="checkbox" checked>Include a second draw</label>
+        <div class="fields" id="inputs-b">
+          <label>Amount borrowed ($)<input id="amount-b" type="number" inputmode="decimal" min="1" max="10000000" step=".01" value="6000" required></label>
+          <label>Monthly fee (%)<input id="rate-b" type="number" inputmode="decimal" min="0" max="100" step=".001" value=".8" required></label>
+          <label>Term in months<select id="term-b"><option>6</option><option>12</option><option>18</option><option>24</option></select></label>
+          <label>Full payoff<select id="payoff-b"><option value="end">At end of term</option></select></label>
+          <label>First bill in month<input id="start-b" type="number" min="1" max="36" step="1" value="3" required></label>
+        </div>
+      </fieldset>
+    </div>
+    <p class="note">For an early payoff, count how many monthly fees will have posted on that draw when you pay the balance. Choose that payment number in the full payoff field.</p>
+    <div class="buttons"><button type="submit">Update schedule</button><button type="button" class="print" id="print">Print schedule</button></div>
+  </form>
+  <noscript><p>Turn on JavaScript to change the amounts. The example below shows both draws paid over their full terms.</p></noscript>
+  <p class="invalid" role="status" id="error" hidden>Complete the highlighted fields to see the revised schedule.</p>
+  <section id="results" aria-labelledby="result-title">
+    <h2 id="result-title">Your payment schedule</h2>
+    <div class="metrics">
+      <div class="metric"><span>Highest monthly outflow</span><output id="peak">$3,168.00</output></div>
+      <div class="metric"><span>Total loan fees</span><output id="fees">$1,008.00</output></div>
+      <div class="metric"><span>Future fees avoided</span><output id="saved">$0.00</output></div>
+    </div>
+    <p class="summary" id="summary" aria-live="polite">The first peak payment falls in month 3. Across both draws, $18,000.00 in principal and $1,008.00 in fees leave your account.</p>
+    <div class="scroll"><table>
+      <caption>Estimated outflow by billing month (USD)</caption><thead><tr><th scope="col">Month</th><th scope="col">First draw</th><th scope="col">Second draw</th><th scope="col">Total due</th></tr></thead>
+      <tbody id="rows">
+        <tr><th scope="row">1</th><td>$2,120.00</td><td>$0.00</td><td>$2,120.00</td></tr>
+        <tr><th scope="row">2</th><td>$2,120.00</td><td>$0.00</td><td>$2,120.00</td></tr>
+        <tr><th scope="row">3</th><td>$2,120.00</td><td>$1,048.00</td><td>$3,168.00</td></tr>
+        <tr><th scope="row">4</th><td>$2,120.00</td><td>$1,048.00</td><td>$3,168.00</td></tr>
+        <tr><th scope="row">5</th><td>$2,120.00</td><td>$1,048.00</td><td>$3,168.00</td></tr>
+        <tr><th scope="row">6</th><td>$2,120.00</td><td>$1,048.00</td><td>$3,168.00</td></tr>
+        <tr><th scope="row">7</th><td>$0.00</td><td>$1,048.00</td><td>$1,048.00</td></tr>
+        <tr><th scope="row">8</th><td>$0.00</td><td>$1,048.00</td><td>$1,048.00</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <div class="reading">
+    <section><h2>Why the fee stays flat</h2>
+      <p>American Express calculates the monthly installment fee on each draw’s original principal. At an illustrative 1% a month, a $12,000 draw costs $120 in fees for each month charged. Paying down half the principal leaves that monthly fee at $120. Paying off the whole draw can avoid fees for later months. <a href="https://www.americanexpress.com/en-us/business/blueprint/help-center/business-line-of-credit/fees/faq.what-fees-are-charged-for-american-express-business-line-of-credit-loans.html">Amex fee rules</a>.</p>
+      <h3>What paying early does to cash</h3>
+      <p>In the example, paying off the first draw with its third bill avoids three $120 fees. The payment on that draw jumps from $2,120 to $8,120 because the remaining principal comes due. The second draw adds $1,048 to the same month, bringing the cash needed to $9,168.</p>
+    </section>
+    <section><h2>How to match your offer</h2>
+      <p>Each draw has its own term and fee. Amex combines installments due in the same month. Use the first billing month for each draw and check its actual due date before planning a transfer. <a href="https://www.americanexpress.com/en-us/business/blueprint/help-center/business-line-of-credit/making-repayments/faq.how-is-my-repayment-amount-determined.html">Amex repayment guide</a>.</p>
+      <p>The estimate splits principal evenly over the term, rounds payments to cents and clears the remaining principal in the payoff month. It assumes one fee has posted per payment, including the payoff payment. Your statement controls the timing, rounding and any overdue charges. This model excludes late fees and covers US installment draws only.</p>
+      <p><a href="https://businessloancompanies.com/kabbage/?utm_source=finofin_cashflow_lab&amp;utm_medium=referral&amp;utm_campaign=regional_worksheets">Read the Kabbage background</a> or <a href="https://businessloancompanies.com/business-loan-calculator/?utm_source=finofin_cashflow_lab&amp;utm_medium=referral&amp;utm_campaign=regional_worksheets">compare an interest-bearing loan</a>.</p>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">An independent BusinessLoanCompanies.com educational tool. American Express issues the product and provides the terms for each draw.</div></footer>
+<script>
+  function installmentDraw(amount, rate, term, payoff, start) {
+    const principal = Math.round(amount * 100);
+    const monthlyFee = Math.round(principal * Math.round(rate * 1000) / 100000);
+    const regularPrincipal = Math.round(principal / term);
+    let balance = principal;
+    const payments = [];
+    for (let number = 1; number <= payoff; number++) {
+      const reduction = number === payoff ? balance : Math.min(regularPrincipal, balance);
+      payments.push({ month: start + number - 1, due: reduction + monthlyFee });
+      balance -= reduction;
+    }
+    return {principal, fees: monthlyFee * payoff, avoided: monthlyFee * (term - payoff), payments};
+  }
+
+  const byId = id => document.getElementById(id);
+  const usd = new Intl.NumberFormat('en-US', {style:'currency', currency:'USD'});
+  const money = cents => usd.format(cents / 100);
+  const form = byId('planner');
+  const second = byId('with-b');
+
+  function refreshPayoffOptions(key) {
+    const end = Number(byId('term-' + key).value);
+    const select = byId('payoff-' + key);
+    const old = select.value;
+    select.replaceChildren(new Option('At end of term', 'end'));
+    for (let number = 1; number < end; number++) {
+      select.add(new Option('At payment ' + number, String(number)));
+    }
+    select.value = Number(old) >= 1 && Number(old) < end ? old : 'end';
+  }
+
+  function readDraw(key, start) {
+    const term = Number(byId('term-' + key).value);
+    const payoff = byId('payoff-' + key).value;
+    return installmentDraw(Number(byId('amount-' + key).value), Number(byId('rate-' + key).value),
+      term, payoff === 'end' ? term : Number(payoff), start);
+  }
+
+  function renderSchedule() {
+    const invalid = !form.checkValidity();
+    byId('error').hidden = !invalid;
+    byId('results').hidden = invalid;
+    if (invalid) return;
+    const draws = [readDraw('a', 1)];
+    if (second.checked) draws.push(readDraw('b', Number(byId('start-b').value)));
+    const lastMonth = Math.max(...draws.map(draw => draw.payments.at(-1).month));
+    const months = Array.from({length:lastMonth}, () => [0, 0]);
+    let principal = 0, fees = 0, savings = 0;
+    draws.forEach((draw, index) => {
+      principal += draw.principal;
+      fees += draw.fees;
+      savings += draw.avoided;
+      draw.payments.forEach(payment => { months[payment.month - 1][index] = payment.due; });
+    });
+    const totals = months.map(([first, later]) => first + later);
+    const peak = Math.max(...totals);
+    const body = byId('rows');
+    body.replaceChildren();
+    months.forEach(([first, later], index) => {
+      const row = body.insertRow();
+      const header = document.createElement('th');
+      header.scope = 'row'; header.textContent = String(index + 1); row.append(header);
+      for (const cents of [first, later, first + later]) row.insertCell().textContent = money(cents);
+    });
+    byId('peak').textContent = money(peak);
+    byId('fees').textContent = money(fees);
+    byId('saved').textContent = money(savings);
+    const scope = draws.length === 1 ? 'For this draw, ' : 'Across both draws, ';
+    byId('summary').textContent = 'The first peak payment falls in month ' + (totals.indexOf(peak) + 1) +
+      '. ' + scope + money(principal) + ' in principal and ' + money(fees) + ' in fees leave your account.';
+  }
+
+  function toggleSecond() {
+    byId('inputs-b').hidden = !second.checked;
+    byId('inputs-b').querySelectorAll('input,select').forEach(field => { field.disabled = !second.checked; });
+  }
+
+  for (const key of ['a', 'b']) {
+    refreshPayoffOptions(key);
+    byId('term-' + key).addEventListener('input', () => refreshPayoffOptions(key));
+  }
+  second.addEventListener('input', toggleSecond);
+  form.addEventListener('input', renderSchedule);
+  form.addEventListener('submit', event => { event.preventDefault(); renderSchedule(); });
+  byId('print').addEventListener('click', () => { if (form.reportValidity()) window.print(); });
+  toggleSecond();
+  renderSchedule();
+</script>
+</body>
+</html>

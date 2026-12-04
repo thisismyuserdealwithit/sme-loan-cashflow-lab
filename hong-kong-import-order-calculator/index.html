@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-HK">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hong Kong import order funding gap calculator | HKBusinessLoans.com</title>
+<meta name="description" content="Price a supplier deposit and balance at two RMB/HKD exchange rates. See your order cost, peak cash shortfall and break-even exchange rate. English and 繁體中文.">
+<style>
+:root{color-scheme:light;--paper:#faf8f2;--ink:#162b26;--muted:#415b50;--accent:#21533f;--rule:#c5d2c7;--tint:#e9efe7;font-family:'Source Sans 3','Microsoft JhengHei',Arial,sans-serif;background:var(--paper);color:var(--ink)}
+*{box-sizing:border-box}body{margin:0}main,header,footer{width:min(1060px,calc(100% - 36px));margin:auto}a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--rule);gap:16px}.brand{font-weight:750;letter-spacing:-.012em;text-decoration:none}.tools{display:none;gap:5px;flex-wrap:wrap}.enhanced .tools{display:flex}.tools a,button{font:inherit;font-size:14px;color:var(--accent);background:transparent;border:1px solid var(--rule);border-radius:5px;padding:7px 10px;text-decoration:none;cursor:pointer}.tools a[aria-current=true]{background:var(--tint);border-color:var(--accent)}a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #b26b07;outline-offset:2px}
+main{padding:36px 0 20px}h1,h2,h3,p{margin:0}h1{font-family:'Source Sans 3','Microsoft JhengHei',Arial,sans-serif;max-width:850px;font-size:clamp(2.15rem,5.2vw,4.25rem);letter-spacing:-.052em;line-height:1.03;font-weight:740}h1 .zh{letter-spacing:-.02em}h2{font-size:clamp(1.4rem,2.7vw,1.9rem);line-height:1.16;letter-spacing:-.027em}p{line-height:1.57;max-width:79ch}.intro{margin:16px 0 28px;font-size:1.12rem}.grid{display:grid;grid-template-columns:.94fr 1.06fr;gap:20px;align-items:start}.panel{padding:23px;border:1px solid var(--rule);border-radius:12px;background:#fff}.summary{background:var(--tint)}fieldset{border:0;margin:18px 0 0;padding:0}legend{font-weight:700;font-size:1rem;line-height:1.35;margin-bottom:9px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:flex;flex-direction:column;justify-content:space-between;font-size:.88rem;line-height:1.3;color:var(--muted)}input{border:1px solid #93a597;border-radius:5px;padding:9px 10px;width:100%;min-width:0;margin-top:4px;font:inherit;font-size:1.03rem;font-variant-numeric:tabular-nums;color:var(--ink);background:white}.actions{display:flex;gap:8px;margin-top:16px}.actions button{background:#fff}.small{color:var(--muted);font-size:.88rem;margin-top:12px}.metric{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:1px solid var(--rule);padding:11px 0}.metric strong{font-size:1.1rem;white-space:nowrap}.metric.first{align-items:start;flex-direction:column;gap:3px;padding-top:15px}.metric.first strong{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em}.number,td{font-variant-numeric:tabular-nums}table{width:100%;border-collapse:collapse;margin-top:9px;font-size:.84rem;line-height:1.35}th,td{border-bottom:1px solid var(--rule);text-align:right;padding:7px 0 7px 7px}th:first-child,td:first-child{text-align:left;padding-left:0}td+td{white-space:nowrap}th{font-weight:650}.table-title{margin-top:20px;font-size:1.05rem}#message{color:#8b301e;font-weight:700}.invalid .numbers{display:none}.article{margin-top:27px;border-top:1px solid var(--rule);padding-top:21px}.article p{margin-top:9px}.article h2{font-size:1.4rem}footer{padding:16px 0 32px;border-top:1px solid var(--rule);font-size:.9rem;line-height:1.5}a{overflow-wrap:anywhere}
+.enhanced[data-language=en] .zh,.enhanced[data-language=zh] .en{display:none!important}:root:not(.enhanced) .zh{display:block}.js-only{display:none}.enhanced .js-only{display:flex}
+@media(max-width:760px){.grid{grid-template-columns:1fr}main{padding-top:27px}.panel{padding:17px}header{flex-wrap:wrap}.metric.first{padding-top:10px}}@media(max-width:395px){main,header,footer{width:calc(100% - 24px)}.panel{padding:12px}.fields{gap:8px}table{font-size:.78rem}}
+@media print{@page{margin:12mm}body{font-size:10pt}main,header,footer{width:100%}header{padding:0 0 6px}main{padding:10px 0}h1{font-size:24pt}.intro{margin:5px 0 9px;font-size:10pt}.tools,.actions{display:none!important}.grid{grid-template-columns:.94fr 1.06fr;gap:10px}.panel{padding:10px}.panel,.article,fieldset,tr{break-inside:avoid}.article{margin-top:9px;padding-top:6px}fieldset{margin-top:6px}legend{margin-bottom:3px}.fields{gap:5px}input{padding:3px}.metric{padding:4px 0}.metric.first strong{font-size:20pt}th,td{padding:3px}.article h2{font-size:14pt}.article p,.small{margin-top:3px}.table-title{margin-top:8px}footer{padding:5px 0}}
+</style></head>
+<body>
+<header><a class="brand" href="https://hkbusinessloans.com/">HKBusinessLoans.com</a><nav class="tools" aria-label="Language / 語言"><a id="english" href="#en" lang="en-HK">English</a><a id="chinese" href="#zh-hk" lang="zh-HK">繁體中文</a></nav></header>
+<main>
+<h1><span class="en" lang="en-HK">Hong Kong import order funding gap calculator</span><span class="zh" lang="zh-HK">香港進口訂單資金缺口計算機</span></h1>
+<p class="intro"><span class="en" lang="en-HK">You pay a supplier in renminbi and invoice your customer in Hong Kong dollars. Enter the two exchange rates and your payment terms to see how much cash you need before the customer settles.</span><span class="zh" lang="zh-HK">供應商以人民幣收款，客戶則以港幣付款。輸入訂金及尾數的匯率與交易條款，計算收回客戶尾數前要墊付多少現金。</span></p>
+<div class="grid">
+<section class="panel"><h2><span class="en" lang="en-HK">Your order</span><span class="zh" lang="zh-HK">訂單資料</span></h2><form id="order" autocomplete="off">
+<fieldset><legend><span class="en" lang="en-HK">Supplier terms</span><span class="zh" lang="zh-HK">供應商條款</span></legend><div class="fields"><label for="invoice"><span class="en" lang="en-HK">Supplier invoice (RMB)</span><span class="zh" lang="zh-HK">供應商發票金額（人民幣）</span><input type="number" inputmode="decimal" id="invoice" value="100000" min="0.01" max="1000000000" step="0.01" required></label>
+<label for="deposit"><span class="en" lang="en-HK">Supplier deposit (%)</span><span class="zh" lang="zh-HK">供應商訂金（%）</span><input type="number" inputmode="decimal" id="deposit" value="30" min="0" max="100" step="0.01" required></label>
+<label for="firstRate"><span class="en" lang="en-HK">Deposit rate (HKD for RMB 1)</span><span class="zh" lang="zh-HK">訂金匯率（每人民幣1元兌港元）</span><input type="number" inputmode="decimal" id="firstRate" value="1.08" min="0.0001" max="100" step="0.0001" required></label>
+<label for="lastRate"><span class="en" lang="en-HK">Balance rate (HKD for RMB 1)</span><span class="zh" lang="zh-HK">尾數匯率（每人民幣1元兌港元）</span><input type="number" inputmode="decimal" id="lastRate" value="1.12" min="0.0001" max="100" step="0.0001" required></label></div></fieldset>
+<fieldset><legend><span class="en" lang="en-HK">HKD cash flows</span><span class="zh" lang="zh-HK">港幣收支</span></legend><div class="fields"><label for="costs"><span class="en" lang="en-HK">Freight and other order costs (HK$)</span><span class="zh" lang="zh-HK">運費及其他訂單開支（港元）</span><input type="number" inputmode="decimal" id="costs" value="8000" min="0" max="1000000000" step="0.01" required></label>
+<label for="sale"><span class="en" lang="en-HK">Total sale to customer (HK$)</span><span class="zh" lang="zh-HK">客戶訂單總額（港元）</span><input type="number" inputmode="decimal" id="sale" value="140000" min="0" max="1000000000" step="0.01" required></label>
+<label for="customer"><span class="en" lang="en-HK">Customer deposit received (HK$)</span><span class="zh" lang="zh-HK">已收客戶訂金（港元）</span><input type="number" inputmode="decimal" id="customer" value="28000" min="0" max="1000000000" step="0.01" required></label>
+<label for="opening"><span class="en" lang="en-HK">Own cash set aside (HK$)</span><span class="zh" lang="zh-HK">已預留自有現金（港元）</span><input type="number" inputmode="decimal" id="opening" value="60000" min="0" max="1000000000" step="0.01" required></label></div></fieldset>
+<div class="actions js-only"><button type="reset"><span class="en" lang="en-HK">Reset example</span><span class="zh" lang="zh-HK">重設示例</span></button><button type="button" id="print"><span class="en" lang="en-HK">Print worksheet</span><span class="zh" lang="zh-HK">列印工作紙</span></button></div>
+</form><noscript><p><span class="en" lang="en-HK">The example below uses the amounts shown. Enable JavaScript to change the calculations.</span><span class="zh" lang="zh-HK">下列示例按以上金額計算。啟用 JavaScript 即可更改數字及重新計算。</span></p></noscript>
+</section>
+<section class="panel summary"><h2><span class="en" lang="en-HK">Cash needed before collection</span><span class="zh" lang="zh-HK">收回尾數前的資金需要</span></h2><div id="result" aria-live="polite"><p id="message"></p><div class="numbers">
+<div class="metric first"><span><span class="en" lang="en-HK">Peak funding gap</span><span class="zh" lang="zh-HK">最高資金缺口</span></span><strong class="number" id="gap">HK$30,800</strong></div>
+<div class="metric"><span><span class="en" lang="en-HK">Total order cost</span><span class="zh" lang="zh-HK">訂單總成本</span></span><strong class="number" id="cost">HK$118,800</strong></div>
+<div class="metric"><span><span class="en" lang="en-HK">Sales less order costs</span><span class="zh" lang="zh-HK">銷售額減訂單成本</span></span><strong class="number" id="surplus">HK$21,200</strong></div>
+<h3 class="table-title"><span class="en" lang="en-HK">Order cash ledger</span><span class="zh" lang="zh-HK">訂單現金收支表</span></h3>
+<table><thead><tr><th scope="col"><span class="en" lang="en-HK">When</span><span class="zh" lang="zh-HK">項目</span></th><th scope="col"><span class="en" lang="en-HK">Movement</span><span class="zh" lang="zh-HK">收支</span></th><th scope="col"><span class="en" lang="en-HK">Cash balance</span><span class="zh" lang="zh-HK">現金結餘</span></th></tr></thead><tbody>
+<tr><th scope="row"><span class="en" lang="en-HK">Opening cash set aside</span><span class="zh" lang="zh-HK">預留現金</span></th><td id="move-0">—</td><td id="bal-0">HK$60,000</td></tr>
+<tr><th scope="row"><span class="en" lang="en-HK">Receive customer deposit</span><span class="zh" lang="zh-HK">收到客戶訂金</span></th><td id="move-1">HK$28,000</td><td id="bal-1">HK$88,000</td></tr>
+<tr><th scope="row"><span class="en" lang="en-HK">Pay supplier deposit</span><span class="zh" lang="zh-HK">支付供應商訂金</span></th><td id="move-2">−HK$32,400</td><td id="bal-2">HK$55,600</td></tr>
+<tr><th scope="row"><span class="en" lang="en-HK">Pay supplier balance</span><span class="zh" lang="zh-HK">支付供應商尾數</span></th><td id="move-3">−HK$78,400</td><td id="bal-3">−HK$22,800</td></tr>
+<tr><th scope="row"><span class="en" lang="en-HK">Pay freight and other costs</span><span class="zh" lang="zh-HK">支付運費及其他開支</span></th><td id="move-4">−HK$8,000</td><td id="bal-4">−HK$30,800</td></tr>
+<tr><th scope="row"><span class="en" lang="en-HK">Collect customer balance</span><span class="zh" lang="zh-HK">收到客戶尾數</span></th><td id="move-5">HK$112,000</td><td id="bal-5">HK$81,200</td></tr></tbody></table>
+<p class="small"><span class="en" lang="en-HK">A negative balance is the amount still to fund at that point. The table assumes the customer deposit clears before any supplier payments and freight falls due before final collection.</span><span class="zh" lang="zh-HK">負數表示當時仍欠的資金。此表假設客戶訂金先到賬，之後才支付供應商貨款，運費亦在收取客戶尾數前支付。</span></p>
+</div></div></section></div>
+<section class="article"><h2><span class="en" lang="en-HK">What if the RMB balance gets more expensive?</span><span class="zh" lang="zh-HK">如果支付人民幣尾數時匯價上升？</span></h2>
+<div id="fxResult" class="numbers"><p><span class="en" lang="en-HK">Each extra HK$0.01 per RMB on the unpaid balance adds</span><span class="zh" lang="zh-HK">每人民幣1元的匯價每上升0.01港元，未付尾數便多花</span> <strong id="sensitivity">HK$700</strong><span class="en">.</span><span class="zh" lang="zh-HK">。</span></p>
+<p><strong><span class="en" lang="en-HK">Break-even balance rate</span><span class="zh" lang="zh-HK">尾數的收支平衡匯率</span></strong> <span id="breakEven">≈ 1.4229 HKD/RMB</span>. <span class="en" lang="en-HK">The break-even rate is the HK dollars left after the deposit and other costs divided by the unpaid RMB. Add any insurance, transfer fees, duties or other direct costs to the freight field. The result excludes financing, overheads and profits tax.</span><span class="zh" lang="zh-HK">收支平衡匯率等於銷售額扣除訂金及其他訂單成本後所剩的港元，除以未付的人民幣金額。保險、匯款手續費、稅項或其他直接成本可加入運費一欄。結果未計融資成本、日常營運開支及利得稅。</span></p></div>
+<p><span class="en" lang="en-HK">In the example, RMB 70,000 remains after the deposit. Paying HK$1.12 instead of HK$1.08 per RMB costs another HK$2,800. The order still has HK$21,200 left after direct costs, but the importer needs HK$30,800 before the final customer payment arrives.</span><span class="zh" lang="zh-HK">示例中，扣除訂金後仍須支付人民幣70,000元。尾數匯率由每人民幣1元兌1.08港元升至1.12港元，多付2,800港元。扣除直接成本後，這張訂單仍有21,200港元盈餘，但在客戶付清尾數前，進口商要另籌30,800港元。</span></p></section>
+<section class="article"><h2><span class="en" lang="en-HK">Which exchange rate goes in the worksheet?</span><span class="zh" lang="zh-HK">工作紙應該用哪個匯率？</span></h2><p><span class="en" lang="en-HK">Divide the HK dollars your bank will debit by the renminbi your supplier will receive. Use the rate already paid for the deposit and a settlement quote or a stress assumption for the balance. The HKMA’s linked exchange rate system covers the Hong Kong dollar against the US dollar. An RMB supplier bill still carries exchange-rate risk.</span><span class="zh" lang="zh-HK">把銀行將扣除的港幣金額，除以供應商實收的人民幣金額。訂金用已成交的匯率，尾數可用銀行報價或自行設定的壓力測試匯率。香港的聯繫匯率制度把港元與美元掛鈎，以人民幣結算的貨款仍有匯率風險。</span> <a class="en" href="https://www.hkma.gov.hk/eng/key-functions/money/linked-exchange-rate-system/how-does-the-lers-work/">HKMA explanation</a><a class="zh" lang="zh-HK" href="https://www.hkma.gov.hk/chi/key-functions/money/linked-exchange-rate-system/how-does-the-lers-work/">香港金融管理局的解說</a></p>
+<p><span class="en" lang="en-HK">For a separate estimate of the HKD cost of an FX payment, use the </span><a class="en" href="https://hkbusinessloans.com/calculators/fx-import-cost-calculator?utm_source=finofin_cashflow_lab&amp;utm_medium=referral&amp;utm_campaign=regional_worksheets">Hong Kong FX import cost calculator</a><span class="en">.</span><span class="zh" lang="zh-HK">如要另外估算外幣付款的港元成本，可使用</span><a class="zh" lang="zh-HK" href="https://hkbusinessloans.com/zh-hk/calculators/fx-import-cost-calculator?utm_source=finofin_cashflow_lab&amp;utm_medium=referral&amp;utm_campaign=regional_worksheets">香港進口外匯成本計算機</a><span class="zh" lang="zh-HK">。</span></p></section>
+</main><footer><span class="en" lang="en-HK">Planning a facility for a purchase order? Match the repayment date to the customer payment.</span><span class="zh" lang="zh-HK">為訂單安排融資時，可把還款日與客戶預計付款日期一併比較。</span> <a class="en" href="https://hkbusinessloans.com/loan-types/trade-finance?utm_source=finofin_cashflow_lab&amp;utm_medium=referral&amp;utm_campaign=regional_worksheets">Hong Kong trade finance guide</a><a class="zh" lang="zh-HK" href="https://hkbusinessloans.com/zh-hk/loan-types/trade-finance?utm_source=finofin_cashflow_lab&amp;utm_medium=referral&amp;utm_campaign=regional_worksheets">香港貿易融資指南</a></footer>
+
+<script>
+const form = document.getElementById('order');
+const root = document.documentElement;
+const result = document.getElementById('result');
+const currency = new Intl.NumberFormat('en-HK', {minimumFractionDigits: 0, maximumFractionDigits: 2});
+let language = 'en';
+function money(cents) {
+  return (cents < 0 ? '−' : '') + 'HK$' + currency.format(Math.abs(cents) / 100);
+}
+function roundedShare(amount, numerator, denominator) {
+  const divisor = BigInt(denominator);
+  return Number((BigInt(amount) * BigInt(numerator) + divisor / 2n) / divisor);
+}
+function calculate(order) {
+  const invoiceFen = Math.round(order.invoice * 100);
+  const depositFen = roundedShare(invoiceFen, Math.round(order.deposit * 100), 10000);
+  const balanceFen = invoiceFen - depositFen;
+  const supplierDeposit = roundedShare(depositFen, Math.round(order.firstRate * 10000), 10000);
+  const supplierBalance = roundedShare(balanceFen, Math.round(order.lastRate * 10000), 10000);
+  const costs = Math.round(order.costs * 100);
+  const sale = Math.round(order.sale * 100);
+  const customerDeposit = Math.round(order.customer * 100);
+  const orderCost = supplierDeposit + supplierBalance + costs;
+  const openingCash = Math.round(order.opening * 100);
+  const moves = [0, customerDeposit, -supplierDeposit, -supplierBalance, -costs, sale - customerDeposit];
+  let balance = openingCash;
+  const balances = moves.map(move => { balance += move; return balance; });
+  return {
+    moves, balances, orderCost, surplus: sale - orderCost,
+    gap: Math.max(0, -Math.min(...balances)), sensitivity: roundedShare(balanceFen, 1, 100),
+    breakEven: balanceFen ? (sale - supplierDeposit - costs) / balanceFen : null
+  };
+}
+function setText(id, value) { document.getElementById(id).textContent = value; }
+function update() {
+  const fields = Array.from(form.querySelectorAll('input'));
+  const order = Object.fromEntries(fields.map(field => [field.id, field.valueAsNumber]));
+  const invalidField = fields.find(field => !field.validity.valid);
+  let message = '';
+  if (invalidField) {
+    const fieldName = invalidField.parentElement.querySelector('.' + language).textContent;
+    message = language === 'en' ? 'Check the value for ' + fieldName + '.' : '請核對「' + fieldName + '」的數值。';
+  } else if (order.customer > order.sale) {
+    message = language === 'en' ? 'The customer deposit exceeds the total sale. Check both amounts.' : '客戶訂金高於訂單總額，請核對兩項金額。';
+  }
+  setText('message', message);
+  result.classList.toggle('invalid', Boolean(message));
+  document.getElementById('fxResult').hidden = Boolean(message);
+  fields.forEach(field => {
+    const valid = field.validity.valid && !(field.id === 'customer' && order.customer > order.sale);
+    field.setAttribute('aria-invalid', String(!valid));
+  });
+  if (message) return;
+  const estimate = calculate(order);
+  for (const [id, value] of Object.entries({gap:estimate.gap,cost:estimate.orderCost,surplus:estimate.surplus,sensitivity:estimate.sensitivity})) setText(id,money(value));
+  estimate.balances.forEach((value, i) => {
+    setText('bal-' + i, money(value));
+    setText('move-' + i, i === 0 ? '—' : money(estimate.moves[i]));
+  });
+  let rate;
+  if (estimate.breakEven === null) rate = language === 'en' ? 'No RMB balance remains' : '已付清人民幣貨款';
+  else if (estimate.breakEven <= 0) rate = language === 'en' ? 'No positive balance rate covers all costs' : '以任何正數匯率支付尾數，銷售額均不足以支付全部成本';
+  else rate = '≈ ' + estimate.breakEven.toFixed(4) + ' HKD/RMB';
+  setText('breakEven',rate);
+}
+function setLanguage() {
+  language = location.hash.toLowerCase() === '#zh-hk' ? 'zh' : 'en';
+  root.classList.add('enhanced');
+  root.dataset.language = language;
+  root.lang = language === 'en' ? 'en-HK' : 'zh-HK';
+  document.getElementById('english').setAttribute('aria-current',String(language === 'en'));
+  document.getElementById('chinese').setAttribute('aria-current',String(language === 'zh'));
+  update();
+}
+form.addEventListener('input',update);
+form.addEventListener('reset',() => requestAnimationFrame(update));
+window.addEventListener('hashchange',setLanguage);
+document.getElementById('print').addEventListener('click',() => window.print());
+setLanguage();
+</script>
+</body></html>
+

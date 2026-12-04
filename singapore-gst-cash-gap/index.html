@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Singapore GST cash gap calculator for unpaid invoices | Singapore Business Loans</title>
+  <meta name="description" content="Check how much cash you need if a customer pays after your Singapore GST payment leaves the bank. Enter your GST bill, cleared cash and expected receipt date.">
+  <style>
+    :root{color-scheme:light;--ink:#122e35;--teal:#006956;--muted:#476264;--line:#bacdc5;--paper:#fcfbf6;--pale:#edf4ec}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 "DM Sans",Arial,sans-serif}
+    .wrap{width:min(100% - 2.2rem,65rem);margin-inline:auto}
+    header{border-bottom:1px solid var(--line)}
+    header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.9rem}
+    .brand{font-weight:750;text-decoration:none;color:var(--ink)}
+    a{color:var(--teal);text-decoration-thickness:.09em;text-underline-offset:.19em}
+    main{padding-block:2.2rem 3.5rem}
+    h1,h2,h3,p{margin:0}h1,h2,.number{font-family:"Source Serif 4",Georgia,serif}
+    h1{max-width:20ch;font-size:clamp(2.35rem,6vw,4.3rem);line-height:1.04;letter-spacing:-.045em}
+    h2{font-weight:650;font-size:1.65rem;line-height:1.16;letter-spacing:-.025em}
+    .intro{max-width:42rem;margin-top:.9rem;color:var(--muted);font-size:1.12rem}
+    .planner{display:grid;grid-template-columns:1.22fr 1fr;align-items:start;gap:1.5rem;margin:1.85rem 0 2.3rem}
+    form,.result{border:1px solid var(--line);border-radius:.55rem;padding:clamp(1rem,3vw,1.65rem)}
+    form{background:white} .result{background:var(--ink);color:white;border-color:var(--ink)}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:.85rem 1rem;margin-top:1rem}.wide{grid-column:1/-1}
+    label{display:block;font-weight:650}input{width:100%;min-height:2.85rem;padding:.5rem .65rem;border:1px solid #809790;border-radius:.25rem;background:white;color:var(--ink);font:inherit}
+    .help{display:block;font-size:.86rem;line-height:1.35;margin:.2rem 0 .4rem;color:var(--muted)}
+    .actions{display:flex;align-items:center;gap:1rem;margin-top:1.2rem;flex-wrap:wrap}
+    button{padding:.65rem 1rem;border:0;border-radius:.3rem;background:var(--teal);color:white;font:inherit;font-weight:650;cursor:pointer}
+    .secondary{border:1px solid var(--line);color:var(--ink);background:white}
+    :focus-visible{outline:3px solid #cf7400;outline-offset:3px}
+    .number{font-size:clamp(2.6rem,5vw,4.1rem);letter-spacing:-.04em;line-height:1.1;margin:.65rem 0 .45rem;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+    #explanation{color:#e7f2ec}.breakdown{margin:1.3rem 0 0}.breakdown div{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.5rem 0;border-top:1px solid #527070}
+    dd{margin:0;text-align:right;overflow-wrap:anywhere;font-weight:650}#status{min-height:1.2rem;font-size:.88rem;color:#78420d}
+    .reading{display:grid;grid-template-columns:1fr 1fr;gap:2rem}.reading section{padding-top:1rem;border-top:2px solid var(--line)}
+    .reading p{margin-top:.7rem}.reading a{white-space:normal}
+    .note{margin-top:1.6rem;padding:1rem;background:var(--pale);border-radius:.3rem}footer{border-top:1px solid var(--line);padding:1rem 0;color:var(--muted);font-size:.91rem}
+    @media(max-width:760px){.planner,.reading{grid-template-columns:1fr}.reading{gap:1.2rem}main{padding-top:1.6rem}}
+    @media(max-width:490px){.row{grid-template-columns:1fr}.wrap{width:calc(100% - 1.7rem)}header .wrap{gap:.7rem}header a{font-size:.9rem}.planner{gap:.8rem}}
+    @media print{body,.result{background:white;color:black}.planner,.reading{display:block}.result,.reading section{margin-top:.8rem;break-inside:avoid}.number,#explanation{color:black}.actions,#status,header .directory,footer{display:none}input{border:0;min-height:0;padding:0}main{padding:0}.row{gap:.3rem}.planner{margin:.6rem 0}.note{background:white}a{color:black}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><a class="brand" href="https://www.singaporebusinessloans.com/">Singapore Business Loans</a><a class="directory" href="https://www.singaporebusinessloans.com/tools/">All tools</a></div></header>
+  <main class="wrap">
+    <h1>Singapore GST cash gap calculator</h1>
+    <p class="intro">If a customer pays after your GST leaves the bank, how much cash will you need on payment day? Start with the GST payable on your return and the cash left after other bills.</p>
+    <div class="planner">
+      <form id="planner">
+        <h2>Your payment and receipt</h2>
+        <div class="row">
+          <div class="wide"><label for="tax">GST payable for the period (S$)</label><span class="help" id="tax-help">Use your net GST payable after allowable credits. Enter 0 for a nil balance or refund.</span><input id="tax" type="number" min="0" max="9999999999.99" step="0.01" required value="6300" aria-describedby="tax-help"></div>
+          <div class="wide"><label for="reserve">Cash available before the customer pays (S$)</label><span class="help" id="reserve-help">Use the cash you can put towards GST after reserving wages, rent and other commitments. Exclude the receipt below.</span><input id="reserve" type="number" min="0" max="9999999999.99" step="0.01" required value="2500" aria-describedby="reserve-help"></div>
+          <div class="wide"><label for="receipt">Amount available from the customer payment (S$)</label><span class="help" id="receipt-help">Enter the amount you could actually use for GST once the money clears.</span><input id="receipt" type="number" min="0" max="9999999999.99" step="0.01" required value="8000" aria-describedby="receipt-help"></div>
+          <div><label for="debit">GST bank payment date</label><input id="debit" type="date" required value="2027-04-30"></div>
+          <div><label for="cleared">Customer cash clears</label><input id="cleared" type="date" required value="2027-05-14"></div>
+        </div>
+        <div class="actions"><button type="submit">Calculate cash gap</button><button class="secondary" id="reset-example" type="button">Reset example</button></div>
+        <p id="status" role="status"></p>
+      </form>
+      <section class="result" aria-live="polite" aria-atomic="true">
+        <h2>Cash needed on payment day</h2>
+        <p class="number" id="gap">S$3,800</p>
+        <p id="explanation">The customer pays 14 days after your GST leaves the bank. Once the S$8,000 clears, it covers the gap.</p>
+        <dl class="breakdown">
+          <div><dt>GST payable</dt><dd id="tax-out">S$6,300</dd></div>
+          <div><dt>Available before the debit</dt><dd id="cash-out">S$2,500</dd></div>
+          <div><dt>Still needed after both dates</dt><dd id="remaining">S$0</dd></div>
+        </dl>
+      </section>
+    </div>
+    <noscript><p class="note">The figures shown are the worked example. Enable JavaScript to enter your own figures.</p></noscript>
+    <div class="reading">
+      <section><h2>Why GST can come due before you’re paid</h2>
+        <p>Under Singapore’s usual time-of-supply rule, issuing the invoice or receiving payment can trigger GST, whichever comes first. So a March sale can appear on a January–March return even if the customer pays in May. Businesses approved for the Cash Accounting Scheme generally account for output tax when they receive payment. <a href="https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/charging-gst-(output-tax)/when-to-report-supplies-in-gst-returns">IRAS time-of-supply rules</a> · <a href="https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/general-gst-schemes/cash-accounting-scheme">IRAS Cash Accounting Scheme</a>.</p>
+        <p>For that January–March period, the usual filing and payment deadline is 30 April. With an approved GIRO arrangement, IRAS normally debits on 15 May or the next working day if that falls on a weekend or public holiday. Use the bank date for your arrangement. <a href="https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/filing-gst/gst-filing-due-dates-and-requests-for-extension">IRAS payment dates and GIRO timetable</a>.</p>
+      </section>
+      <section><h2>What changes the answer</h2>
+        <p>In the example a business owes S$6,300 and has S$2,500 set aside. An S$8,000 customer payment clears on 14 May, two weeks after the 30 April debit. The business needs S$3,800 to make the payment on time. If the same receipt clears on 29 April, the shortfall falls to zero.</p>
+        <p>The calculation assumes cash earmarked for GST stays available until payment. A receipt clearing on the same day counts as arriving after the debit, because the order of bank transactions matters. Change the cash reserve if another bill will fall due first.</p>
+        <p>If you have an advance offer against the unpaid invoice, enter the discount and processing fee in the <a href="https://www.singaporebusinessloans.com/tools/invoice-apr/?utm_source=finofin_cashflow_lab&amp;utm_medium=referral&amp;utm_campaign=regional_worksheets">invoice financing calculator</a> to see what it would cost.</p>
+      </section>
+    </div>
+    <p class="note">This worksheet uses the GST balance from your records. For a filing decision or a specific payment date, check your return and myTax Portal. Your entries stay in this browser tab.</p>
+  </main>
+  <footer><div class="wrap">Singapore Business Loans · IRAS guidance checked 4 December 2026</div></footer>
+  <script>
+    const planner = document.getElementById('planner');
+    const statusMessage = document.getElementById('status');
+    const result = document.querySelector('.result');
+    function formatMoney(cents) {
+      return 'S$' + (cents / 100).toLocaleString('en-SG', {
+        minimumFractionDigits: cents % 100 === 0 ? 0 : 2,
+        maximumFractionDigits: 2
+      });
+    }
+    function update() {
+      if (!planner.reportValidity()) return;
+      const cents = id => Math.round(document.getElementById(id).valueAsNumber * 100);
+      const tax = cents('tax');
+      const reserve = cents('reserve');
+      const receipt = cents('receipt');
+      const days = (document.getElementById('cleared').valueAsNumber - document.getElementById('debit').valueAsNumber) / 86400000;
+      const available = reserve + (days < 0 ? receipt : 0);
+      const gap = Math.max(0, tax - available);
+      const remaining = Math.max(0, tax - reserve - receipt);
+      document.getElementById('gap').textContent = formatMoney(gap);
+      document.getElementById('tax-out').textContent = formatMoney(tax);
+      document.getElementById('cash-out').textContent = formatMoney(available);
+      document.getElementById('remaining').textContent = formatMoney(remaining);
+      let note;
+      if (tax === 0) {
+        note = 'You entered zero GST payable for this period.';
+      } else if (receipt === 0) {
+        note = gap ? 'With no customer receipt entered, the full gap remains to be covered.' : 'Your cash reserve covers the GST payable.';
+      } else if (days < 0) {
+        note = 'The customer cash clears before the GST payment, so it is included in the available balance.';
+      } else if (days === 0) {
+        note = 'Both transactions fall on the same day. This estimate assumes the GST debit happens first.';
+      } else {
+        note = 'The customer pays ' + days + (days === 1 ? ' day' : ' days') + ' after your GST leaves the bank.';
+      }
+      if (tax > 0 && receipt > 0 && days >= 0) {
+        if (remaining > 0) note += ' Even after the receipt, you still need ' + formatMoney(remaining) + '.';
+        else if (gap > 0) note += ' Once the ' + formatMoney(receipt) + ' clears, it covers the gap.';
+        else note += ' Your cash reserve already covers the payment.';
+      }
+      document.getElementById('explanation').textContent = note;
+      result.hidden = false;
+      statusMessage.textContent = '';
+    }
+    planner.addEventListener('input', () => {
+      result.hidden = true;
+      statusMessage.textContent = 'Calculate again to see the updated result.';
+    });
+    planner.addEventListener('submit', event => { event.preventDefault(); update(); });
+    document.getElementById('reset-example').addEventListener('click', () => { planner.reset(); update(); });
+  </script>
+</body>
+</html>
